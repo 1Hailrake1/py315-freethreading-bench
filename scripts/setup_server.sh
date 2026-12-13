@@ -20,7 +20,13 @@ else
     echo "governor: unavailable in this VM (recorded in environment.json)"
 fi
 
-# uv for the invoking user (not root).
+# uv for the invoking user (root if run as root).
 target_user=${SUDO_USER:-$USER}
-sudo -u "$target_user" bash -c "curl -LsSf https://astral.sh/uv/$UV_VERSION/install.sh | sh"
-echo "done; open a new shell or run: source \$HOME/.local/bin/env"
+sudo -u "$target_user" -H bash -o pipefail -c "curl -LsSf https://astral.sh/uv/$UV_VERSION/install.sh | sh"
+uv_bin=$(sudo -u "$target_user" -H bash -c 'echo $HOME')/.local/bin/uv
+if [ ! -x "$uv_bin" ]; then
+    echo "uv was not installed to $uv_bin" >&2
+    exit 1
+fi
+echo "uv: $("$uv_bin" --version)"
+echo 'done; now run: export PATH="$HOME/.local/bin:$PATH"'

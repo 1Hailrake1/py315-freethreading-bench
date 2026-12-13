@@ -22,7 +22,7 @@ sudo ./scripts/setup_server.sh
 ```
 
 ```bash
-source $HOME/.local/bin/env
+export PATH="$HOME/.local/bin:$PATH" && uv --version
 ```
 
 ```bash
