@@ -1,0 +1,305 @@
+2026-12-13 18:08:21,371 INFO run 20261213T180821Z_quick commit 857033b9ee57404f37ab0b310f599a0262219807 dirty=False cpus=2 order=[0, 1]
+2026-12-13 18:08:23,883 INFO calibrate w1_cpu size=40 wall=0.07164862200033895
+2026-12-13 18:08:24,518 INFO calibrate w1_cpu size=279 wall=0.47668578000002526
+2026-12-13 18:08:24,696 INFO calibrate w2_counter size=20000 wall=0.013737337000293337
+2026-12-13 18:08:24,995 INFO calibrate w2_counter size=242647 wall=0.12597895899989453
+2026-12-13 18:08:25,373 INFO calibrate w2_counter size=321015 wall=0.20252045799998086
+2026-12-13 18:08:25,697 INFO calibrate w2_counter size=264183 wall=0.14211024999985966
+2026-12-13 18:08:25,877 INFO calibrate w2_dict size=20000 wall=0.0157904329998928
+2026-12-13 18:08:26,191 INFO calibrate w2_dict size=211098 wall=0.13125820100003693
+2026-12-13 18:08:26,533 INFO calibrate w2_dict size=268044 wall=0.15513165399988793
+2026-12-13 18:08:26,716 INFO calibrate w2_queue size=5000 wall=0.017155234000256314
+2026-12-13 18:08:27,012 INFO calibrate w2_queue size=48576 wall=0.12554485100008606
+2026-12-13 18:08:27,356 INFO calibrate w2_queue size=64486 wall=0.16738560300018435
+2026-12-13 18:08:27,856 INFO calibrate w3_numpy size=200 wall=0.15754483199998504
+2026-12-13 18:08:28,452 INFO calibrate w3_numpy size=634 wall=0.31761382400009097
+2026-12-13 18:08:29,240 INFO calibrate w3_numpy size=998 wall=0.492423604999658
+2026-12-13 18:08:29,701 INFO calibrate w4_server size=100 wall=0.310188387999915
+2026-12-13 18:08:30,402 INFO calibrate w4_server size=161 wall=0.5142815789999986
+2026-12-13 18:08:30,553 INFO calibrate w5_alloc size=50000 wall=0.023572616000365088
+2026-12-13 18:08:31,671 INFO calibrate w5_alloc size=1060552 wall=0.938907090000157
+2026-12-13 18:08:32,266 INFO calibrate w5_alloc size=564780 wall=0.4480521079999562
+2026-12-13 18:08:32,269 INFO plan: 138 cells x 2 repeats = 276 runs; workers=[1, 2] base=[1, 2]
+2026-12-13 18:08:32,269 INFO estimate: 1.4 min per round, 0.05 h total
+2026-12-13 18:08:32,269 INFO 0 runs already recorded
+2026-12-13 18:08:32,270 INFO round 1/2: 138 runs
+2026-12-13 18:08:32,951 INFO w1_cpu|threads|3.15|1|0 wall=0.508 steal=1.47%
+2026-12-13 18:08:33,832 INFO w4_server|interpreters|3.15t|1|0 wall=0.589 steal=1.11%
+2026-12-13 18:08:34,553 INFO w5_alloc|interpreters|3.15|1|0 wall=0.501 steal=1.41%
+2026-12-13 18:08:35,432 INFO w2_queue|interpreters|3.15|2|0 wall=0.532 steal=1.14%
+2026-12-13 18:08:36,558 INFO w5_alloc|interpreters|3.15t|1|0 wall=0.896 steal=1.77%
+2026-12-13 18:08:37,447 INFO w3_numpy|threads|3.14t|2|0 wall=0.374 steal=0.00%
+2026-12-13 18:08:38,103 INFO w3_numpy|threads|3.15|2|0 wall=0.339 steal=0.00%
+2026-12-13 18:08:39,047 INFO w4_server|processes|3.15|1|0 wall=0.576 steal=3.23%
+2026-12-13 18:08:39,914 INFO w1_cpu|threads|3.14|2|0 wall=0.636 steal=0.56%
+2026-12-13 18:08:40,522 INFO w3_numpy|threads|3.15t|2|0 wall=0.234 steal=0.82%
+2026-12-13 18:08:41,267 INFO w5_alloc|processes|3.15|1|0 wall=0.452 steal=1.35%
+2026-12-13 18:08:41,720 INFO w2_dict|threads|3.14t|1|0 wall=0.188 steal=0.00%
+2026-12-13 18:08:42,286 INFO w5_alloc|processes|3.15|2|0 wall=0.277 steal=1.75%
+2026-12-13 18:08:42,754 INFO w2_dict|threads|3.15|1|0 wall=0.263 steal=0.00%
+2026-12-13 18:08:43,637 INFO w4_server|interpreters|3.14t|1|0 wall=0.576 steal=2.27%
+2026-12-13 18:08:44,399 INFO w5_alloc|threads|3.15-jit|2|0 wall=0.600 steal=1.27%
+2026-12-13 18:08:44,611 INFO startup_imports|None|3.14t|1|0 wall=0.068 steal=0.00%
+2026-12-13 18:08:45,679 INFO w4_server|processes|3.14t|1|0 wall=0.659 steal=1.80%
+2026-12-13 18:08:46,338 INFO w5_alloc|threads|3.14|1|0 wall=0.498 steal=1.54%
+2026-12-13 18:08:47,049 INFO w4_server|threads|3.15-jit|1|0 wall=0.519 steal=1.37%
+2026-12-13 18:08:47,408 INFO w2_queue|threads|3.15|1|0 wall=0.159 steal=0.00%
+2026-12-13 18:08:47,810 INFO w1_cpu|processes|3.15-jit|2|0 wall=0.154 steal=1.25%
+2026-12-13 18:08:48,575 INFO w1_cpu|processes|3.15t|2|0 wall=0.425 steal=1.96%
+2026-12-13 18:08:48,766 INFO startup_imports|None|3.14|1|0 wall=0.065 steal=0.00%
+2026-12-13 18:08:49,537 INFO w4_server|interpreters|3.15|1|0 wall=0.552 steal=1.33%
+2026-12-13 18:08:49,876 INFO w2_counter|threads|3.15|1|0 wall=0.161 steal=0.00%
+2026-12-13 18:08:50,183 INFO w2_counter|threads|3.15-jit|2|0 wall=0.125 steal=0.00%
+2026-12-13 18:08:51,270 INFO w2_queue|interpreters|3.15|1|0 wall=0.754 steal=0.94%
+2026-12-13 18:08:52,110 INFO w3_numpy|threads|3.14|1|0 wall=0.455 steal=1.16%
+2026-12-13 18:08:52,161 INFO startup_bare|None|3.15t|1|0 wall=0.017 steal=0.00%
+2026-12-13 18:08:52,966 INFO w2_queue|processes|3.15|2|0 wall=0.477 steal=1.89%
+2026-12-13 18:08:53,306 INFO w2_dict|threads|3.15-jit|1|0 wall=0.154 steal=0.00%
+2026-12-13 18:08:53,923 INFO w5_alloc|processes|3.14t|2|0 wall=0.296 steal=0.82%
+2026-12-13 18:08:54,894 INFO w4_server|processes|3.14|1|0 wall=0.586 steal=2.06%
+2026-12-13 18:08:55,386 INFO w2_counter|threads|3.14t|2|0 wall=0.264 steal=1.05%
+2026-12-13 18:08:56,249 INFO w4_server|threads|3.15t|1|0 wall=0.638 steal=1.18%
+2026-12-13 18:08:57,070 INFO w4_server|processes|3.15-jit|1|0 wall=0.498 steal=1.20%
+2026-12-13 18:08:58,150 INFO w1_cpu|processes|3.14t|1|0 wall=0.696 steal=0.00%
+2026-12-13 18:08:58,921 INFO w5_alloc|processes|3.15t|2|0 wall=0.479 steal=1.30%
+2026-12-13 18:08:59,760 INFO w2_queue|threads|3.14t|2|0 wall=0.590 steal=1.19%
+2026-12-13 18:09:00,456 INFO w5_alloc|threads|3.14|2|0 wall=0.522 steal=0.70%
+2026-12-13 18:09:00,912 INFO w2_dict|threads|3.15t|2|0 wall=0.208 steal=1.09%
+2026-12-13 18:09:01,316 INFO w1_cpu|threads|3.15-jit|1|0 wall=0.262 steal=0.00%
+2026-12-13 18:09:01,664 INFO w2_counter|threads|3.14|1|0 wall=0.152 steal=0.00%
+2026-12-13 18:09:02,017 INFO w2_queue|threads|3.14|1|0 wall=0.163 steal=0.00%
+2026-12-13 18:09:02,070 INFO startup_bare|None|3.14t|1|0 wall=0.017 steal=0.00%
+2026-12-13 18:09:02,741 INFO w5_alloc|threads|3.15|2|0 wall=0.514 steal=1.43%
+2026-12-13 18:09:02,787 INFO startup_bare|None|3.15|1|0 wall=0.014 steal=0.00%
+2026-12-13 18:09:03,274 INFO w4_server|processes|3.15-jit|2|0 wall=0.237 steal=0.00%
+2026-12-13 18:09:03,803 INFO w4_server|processes|3.15|2|0 wall=0.260 steal=1.87%
+2026-12-13 18:09:04,306 INFO w1_cpu|threads|3.15t|2|0 wall=0.342 steal=0.97%
+2026-12-13 18:09:05,061 INFO w1_cpu|interpreters|3.14|1|0 wall=0.521 steal=1.33%
+2026-12-13 18:09:06,006 INFO w2_queue|threads|3.15t|2|0 wall=0.696 steal=1.06%
+2026-12-13 18:09:06,720 INFO w1_cpu|interpreters|3.15|1|0 wall=0.498 steal=0.00%
+2026-12-13 18:09:07,518 INFO w5_alloc|threads|3.15t|2|0 wall=0.649 steal=1.21%
+2026-12-13 18:09:07,936 INFO w2_dict|threads|3.14|1|0 wall=0.204 steal=0.00%
+2026-12-13 18:09:08,636 INFO w5_alloc|interpreters|3.14|1|0 wall=0.477 steal=2.86%
+2026-12-13 18:09:09,207 INFO w4_server|processes|3.14|2|0 wall=0.274 steal=0.00%
+2026-12-13 18:09:09,654 INFO w1_cpu|threads|3.15-jit|2|0 wall=0.302 steal=2.11%
+2026-12-13 18:09:10,110 INFO w4_server|threads|3.15-jit|2|0 wall=0.292 steal=0.00%
+2026-12-13 18:09:10,474 INFO w2_counter|threads|3.14|2|0 wall=0.168 steal=0.00%
+2026-12-13 18:09:11,315 INFO w1_cpu|threads|3.14t|1|0 wall=0.640 steal=1.20%
+2026-12-13 18:09:12,146 INFO w1_cpu|processes|3.14|1|0 wall=0.500 steal=1.20%
+2026-12-13 18:09:12,511 INFO w2_dict|threads|3.15|2|0 wall=0.175 steal=0.00%
+2026-12-13 18:09:13,217 INFO w5_alloc|interpreters|3.14t|1|0 wall=0.453 steal=1.43%
+2026-12-13 18:09:13,662 INFO w4_server|interpreters|3.15|2|0 wall=0.247 steal=0.00%
+2026-12-13 18:09:14,110 INFO w2_counter|threads|3.15t|2|0 wall=0.246 steal=1.14%
+2026-12-13 18:09:14,910 INFO w5_alloc|processes|3.14t|1|0 wall=0.450 steal=1.25%
+2026-12-13 18:09:15,649 INFO w4_server|interpreters|3.14|1|0 wall=0.495 steal=0.00%
+2026-12-13 18:09:16,214 INFO w2_counter|processes|3.15|1|0 wall=0.210 steal=1.79%
+2026-12-13 18:09:16,588 INFO w2_queue|threads|3.15|2|0 wall=0.189 steal=1.30%
+2026-12-13 18:09:16,888 INFO w2_queue|threads|3.15-jit|1|0 wall=0.118 steal=3.45%
+2026-12-13 18:09:17,246 INFO w2_counter|threads|3.15t|1|0 wall=0.164 steal=0.00%
+2026-12-13 18:09:17,709 INFO w4_server|threads|3.15|2|0 wall=0.300 steal=1.00%
+2026-12-13 18:09:18,214 INFO w3_numpy|threads|3.14|2|0 wall=0.256 steal=0.00%
+2026-12-13 18:09:18,714 INFO w5_alloc|processes|3.14|2|0 wall=0.232 steal=0.00%
+2026-12-13 18:09:19,524 INFO w3_numpy|threads|3.14t|1|0 wall=0.474 steal=1.22%
+2026-12-13 18:09:20,289 INFO w1_cpu|processes|3.15|1|0 wall=0.479 steal=0.00%
+2026-12-13 18:09:20,987 INFO w1_cpu|processes|3.14t|2|0 wall=0.387 steal=2.13%
+2026-12-13 18:09:21,976 INFO w2_queue|interpreters|3.15t|2|0 wall=0.594 steal=0.51%
+2026-12-13 18:09:22,602 INFO w1_cpu|interpreters|3.14t|2|0 wall=0.336 steal=1.60%
+2026-12-13 18:09:23,082 INFO w1_cpu|processes|3.15|2|0 wall=0.245 steal=0.00%
+2026-12-13 18:09:23,896 INFO w1_cpu|threads|3.15t|1|0 wall=0.630 steal=0.00%
+2026-12-13 18:09:24,032 INFO startup_imports|None|3.15|1|0 wall=0.044 steal=0.00%
+2026-12-13 18:09:24,635 INFO w5_alloc|threads|3.15-jit|1|0 wall=0.459 steal=3.33%
+2026-12-13 18:09:25,013 INFO w2_queue|threads|3.14|2|0 wall=0.183 steal=0.00%
+2026-12-13 18:09:25,060 INFO startup_bare|None|3.15-jit|1|0 wall=0.015 steal=0.00%
+2026-12-13 18:09:25,343 INFO w2_counter|threads|3.15-jit|1|0 wall=0.105 steal=3.45%
+2026-12-13 18:09:25,673 INFO w2_dict|threads|3.15-jit|2|0 wall=0.136 steal=0.00%
+2026-12-13 18:09:25,822 INFO startup_imports|None|3.15-jit|1|0 wall=0.048 steal=0.00%
+2026-12-13 18:09:26,731 INFO w2_queue|processes|3.15|1|0 wall=0.536 steal=1.11%
+2026-12-13 18:09:27,237 INFO w1_cpu|threads|3.14t|2|0 wall=0.335 steal=0.00%
+2026-12-13 18:09:27,725 INFO w1_cpu|interpreters|3.14|2|0 wall=0.265 steal=2.02%
+2026-12-13 18:09:28,298 INFO w1_cpu|processes|3.15-jit|1|0 wall=0.284 steal=1.75%
+2026-12-13 18:09:28,960 INFO w4_server|threads|3.14|1|0 wall=0.473 steal=1.54%
+2026-12-13 18:09:29,573 INFO w4_server|processes|3.14t|2|0 wall=0.283 steal=1.64%
+2026-12-13 18:09:30,516 INFO w1_cpu|interpreters|3.15t|1|0 wall=0.687 steal=1.08%
+2026-12-13 18:09:30,933 INFO w2_queue|threads|3.14t|1|0 wall=0.212 steal=2.33%
+2026-12-13 18:09:31,443 INFO w4_server|threads|3.15t|2|0 wall=0.315 steal=0.97%
+2026-12-13 18:09:31,667 INFO startup_imports|None|3.15t|1|0 wall=0.067 steal=4.35%
+2026-12-13 18:09:32,429 INFO w3_numpy|threads|3.15|1|0 wall=0.462 steal=0.00%
+2026-12-13 18:09:33,977 INFO w2_counter|processes|3.15|2|0 wall=1.102 steal=1.37%
+2026-12-13 18:09:34,784 INFO w5_alloc|interpreters|3.15t|2|0 wall=0.556 steal=1.92%
+2026-12-13 18:09:35,179 INFO w2_queue|threads|3.15t|1|0 wall=0.180 steal=0.00%
+2026-12-13 18:09:35,551 INFO w2_counter|threads|3.14t|1|0 wall=0.168 steal=2.63%
+2026-12-13 18:09:36,194 INFO w4_server|threads|3.15|1|0 wall=0.464 steal=0.00%
+2026-12-13 18:09:36,775 INFO w5_alloc|threads|3.15|1|0 wall=0.438 steal=0.00%
+2026-12-13 18:09:37,351 INFO w5_alloc|threads|3.14t|1|0 wall=0.405 steal=1.75%
+2026-12-13 18:09:37,929 INFO w4_server|processes|3.15t|2|0 wall=0.269 steal=1.72%
+2026-12-13 18:09:38,336 INFO w2_dict|threads|3.15t|1|0 wall=0.175 steal=0.00%
+2026-12-13 18:09:39,090 INFO w3_numpy|threads|3.15t|1|0 wall=0.442 steal=0.00%
+2026-12-13 18:09:39,839 INFO w5_alloc|processes|3.14|1|0 wall=0.451 steal=0.00%
+2026-12-13 18:09:40,744 INFO w4_server|processes|3.15t|1|0 wall=0.556 steal=0.00%
+2026-12-13 18:09:41,694 INFO w1_cpu|interpreters|3.14t|1|0 wall=0.681 steal=2.11%
+2026-12-13 18:09:42,109 INFO w5_alloc|threads|3.14t|2|0 wall=0.254 steal=0.00%
+2026-12-13 18:09:42,696 INFO w1_cpu|processes|3.14|2|0 wall=0.277 steal=0.87%
+2026-12-13 18:09:43,051 INFO w2_queue|threads|3.15-jit|2|0 wall=0.177 steal=2.70%
+2026-12-13 18:09:44,308 INFO w5_alloc|processes|3.15t|1|0 wall=0.900 steal=2.38%
+2026-12-13 18:09:44,774 INFO w1_cpu|interpreters|3.15|2|0 wall=0.264 steal=1.10%
+2026-12-13 18:09:45,153 INFO w2_dict|threads|3.14|2|0 wall=0.173 steal=1.32%
+2026-12-13 18:09:45,813 INFO w1_cpu|threads|3.14|1|0 wall=0.482 steal=0.00%
+2026-12-13 18:09:46,379 INFO w4_server|interpreters|3.14t|2|0 wall=0.287 steal=1.75%
+2026-12-13 18:09:46,888 INFO w4_server|interpreters|3.14|2|0 wall=0.271 steal=1.96%
+2026-12-13 18:09:48,040 INFO w2_queue|interpreters|3.15t|1|0 wall=0.785 steal=0.88%
+2026-12-13 18:09:48,089 INFO startup_bare|None|3.14|1|0 wall=0.016 steal=0.00%
+2026-12-13 18:09:49,057 INFO w5_alloc|threads|3.15t|1|0 wall=0.805 steal=1.03%
+2026-12-13 18:09:49,413 INFO w2_counter|threads|3.15|2|0 wall=0.158 steal=1.35%
+2026-12-13 18:09:50,458 INFO w1_cpu|processes|3.15t|1|0 wall=0.676 steal=0.00%
+2026-12-13 18:09:50,931 INFO w4_server|threads|3.14t|2|0 wall=0.276 steal=2.06%
+2026-12-13 18:09:51,580 INFO w1_cpu|threads|3.15|2|0 wall=0.487 steal=0.75%
+2026-12-13 18:09:52,316 INFO w4_server|threads|3.14t|1|0 wall=0.513 steal=2.78%
+2026-12-13 18:09:52,824 INFO w5_alloc|interpreters|3.14t|2|0 wall=0.246 steal=0.00%
+2026-12-13 18:09:53,400 INFO w1_cpu|interpreters|3.15t|2|0 wall=0.335 steal=0.88%
+2026-12-13 18:09:53,838 INFO w5_alloc|interpreters|3.15|2|0 wall=0.238 steal=2.30%
+2026-12-13 18:09:54,394 INFO w4_server|interpreters|3.15t|2|0 wall=0.302 steal=2.70%
+2026-12-13 18:09:54,887 INFO w4_server|threads|3.14|2|0 wall=0.320 steal=0.00%
+2026-12-13 18:09:55,332 INFO w5_alloc|interpreters|3.14|2|0 wall=0.233 steal=2.22%
+2026-12-13 18:09:55,789 INFO w2_dict|threads|3.14t|2|0 wall=0.205 steal=0.00%
+2026-12-13 18:09:55,790 INFO round 1 done in 1.4 min; projected remaining 0.02 h
+2026-12-13 18:09:55,790 INFO round 2/2: 138 runs
+2026-12-13 18:09:56,308 INFO w3_numpy|threads|3.15|2|1 wall=0.270 steal=1.90%
+2026-12-13 18:09:56,724 INFO w5_alloc|threads|3.14t|2|1 wall=0.254 steal=0.00%
+2026-12-13 18:09:57,712 INFO w2_queue|interpreters|3.15|2|1 wall=0.658 steal=1.50%
+2026-12-13 18:09:58,251 INFO w4_server|processes|3.14|2|1 wall=0.257 steal=1.89%
+2026-12-13 18:09:58,695 INFO w4_server|threads|3.15t|2|1 wall=0.266 steal=2.20%
+2026-12-13 18:09:59,248 INFO w4_server|interpreters|3.14t|2|1 wall=0.280 steal=1.75%
+2026-12-13 18:09:59,619 INFO w2_queue|threads|3.15|2|1 wall=0.188 steal=0.00%
+2026-12-13 18:09:59,967 INFO w2_dict|threads|3.15|1|1 wall=0.158 steal=0.00%
+2026-12-13 18:10:00,717 INFO w5_alloc|threads|3.15t|2|1 wall=0.598 steal=2.52%
+2026-12-13 18:10:01,356 INFO w1_cpu|interpreters|3.14t|2|1 wall=0.359 steal=0.00%
+2026-12-13 18:10:01,821 INFO w4_server|threads|3.14t|2|1 wall=0.276 steal=1.14%
+2026-12-13 18:10:02,509 INFO w4_server|threads|3.14|1|1 wall=0.495 steal=1.43%
+2026-12-13 18:10:03,242 INFO w2_queue|threads|3.15t|2|1 wall=0.510 steal=2.03%
+2026-12-13 18:10:03,571 INFO w2_counter|threads|3.15|1|1 wall=0.141 steal=0.00%
+2026-12-13 18:10:03,626 INFO startup_bare|None|3.14t|1|1 wall=0.018 steal=14.29%
+2026-12-13 18:10:03,807 INFO startup_imports|None|3.14|1|1 wall=0.060 steal=0.00%
+2026-12-13 18:10:04,273 INFO w2_counter|threads|3.15t|2|1 wall=0.262 steal=1.08%
+2026-12-13 18:10:04,662 INFO w4_server|threads|3.15-jit|2|1 wall=0.224 steal=2.50%
+2026-12-13 18:10:05,377 INFO w4_server|threads|3.15t|1|1 wall=0.512 steal=1.41%
+2026-12-13 18:10:06,140 INFO w4_server|interpreters|3.14|1|1 wall=0.511 steal=1.32%
+2026-12-13 18:10:06,465 INFO w2_counter|threads|3.15|2|1 wall=0.143 steal=0.00%
+2026-12-13 18:10:07,044 INFO w4_server|processes|3.15t|2|1 wall=0.292 steal=0.00%
+2026-12-13 18:10:07,614 INFO w5_alloc|threads|3.14t|1|1 wall=0.407 steal=1.72%
+2026-12-13 18:10:07,779 INFO startup_imports|None|3.15t|1|1 wall=0.054 steal=0.00%
+2026-12-13 18:10:08,327 INFO w3_numpy|threads|3.14t|2|1 wall=0.252 steal=1.82%
+2026-12-13 18:10:08,377 INFO startup_bare|None|3.14|1|1 wall=0.016 steal=0.00%
+2026-12-13 18:10:09,150 INFO w4_server|interpreters|3.15|1|1 wall=0.537 steal=2.60%
+2026-12-13 18:10:10,009 INFO w1_cpu|processes|3.14|1|1 wall=0.515 steal=1.18%
+2026-12-13 18:10:10,398 INFO w1_cpu|processes|3.15-jit|2|1 wall=0.159 steal=0.00%
+2026-12-13 18:10:10,882 INFO w1_cpu|interpreters|3.15|2|1 wall=0.285 steal=1.01%
+2026-12-13 18:10:11,629 INFO w5_alloc|threads|3.14|2|1 wall=0.571 steal=1.92%
+2026-12-13 18:10:12,586 INFO w1_cpu|interpreters|3.14t|1|1 wall=0.648 steal=0.00%
+2026-12-13 18:10:13,238 INFO w1_cpu|threads|3.14|1|1 wall=0.483 steal=0.00%
+2026-12-13 18:10:13,774 INFO w1_cpu|processes|3.14|2|1 wall=0.265 steal=1.83%
+2026-12-13 18:10:14,358 INFO w1_cpu|processes|3.15-jit|1|1 wall=0.303 steal=0.00%
+2026-12-13 18:10:15,119 INFO w1_cpu|processes|3.15t|2|1 wall=0.429 steal=0.66%
+2026-12-13 18:10:15,557 INFO w2_queue|threads|3.15t|1|1 wall=0.188 steal=2.27%
+2026-12-13 18:10:15,926 INFO w2_queue|threads|3.14|1|1 wall=0.161 steal=0.00%
+2026-12-13 18:10:16,614 INFO w4_server|threads|3.14|2|1 wall=0.458 steal=2.07%
+2026-12-13 18:10:17,051 INFO w2_queue|threads|3.15-jit|2|1 wall=0.224 steal=1.15%
+2026-12-13 18:10:17,790 INFO w1_cpu|threads|3.15|2|1 wall=0.540 steal=0.65%
+2026-12-13 18:10:18,631 INFO w5_alloc|processes|3.14t|1|1 wall=0.459 steal=2.38%
+2026-12-13 18:10:19,117 INFO w4_server|processes|3.15-jit|2|1 wall=0.237 steal=1.06%
+2026-12-13 18:10:19,414 INFO w2_counter|threads|3.15-jit|2|1 wall=0.116 steal=1.61%
+2026-12-13 18:10:20,237 INFO w5_alloc|processes|3.14|1|1 wall=0.494 steal=0.00%
+2026-12-13 18:10:21,337 INFO w2_queue|interpreters|3.15|1|1 wall=0.755 steal=0.00%
+2026-12-13 18:10:22,449 INFO w1_cpu|threads|3.14t|1|1 wall=0.805 steal=1.79%
+2026-12-13 18:10:23,670 INFO w1_cpu|interpreters|3.15t|1|1 wall=0.902 steal=0.00%
+2026-12-13 18:10:24,277 INFO w3_numpy|threads|3.15t|2|1 wall=0.308 steal=1.67%
+2026-12-13 18:10:24,883 INFO w4_server|processes|3.15|2|1 wall=0.315 steal=1.57%
+2026-12-13 18:10:25,279 INFO w2_counter|threads|3.14|2|1 wall=0.191 steal=0.00%
+2026-12-13 18:10:26,072 INFO w5_alloc|processes|3.15|1|1 wall=0.478 steal=1.27%
+2026-12-13 18:10:26,135 INFO startup_bare|None|3.15t|1|1 wall=0.020 steal=0.00%
+2026-12-13 18:10:26,187 INFO startup_bare|None|3.15|1|1 wall=0.016 steal=16.67%
+2026-12-13 18:10:27,017 INFO w3_numpy|threads|3.14|1|1 wall=0.489 steal=1.20%
+2026-12-13 18:10:27,307 INFO w2_counter|threads|3.15-jit|1|1 wall=0.108 steal=3.33%
+2026-12-13 18:10:28,941 INFO w2_counter|processes|3.15|2|1 wall=1.218 steal=0.65%
+2026-12-13 18:10:29,517 INFO w4_server|threads|3.15|2|1 wall=0.387 steal=1.63%
+2026-12-13 18:10:29,886 INFO w2_counter|threads|3.15t|1|1 wall=0.173 steal=0.00%
+2026-12-13 18:10:30,438 INFO w3_numpy|threads|3.14|2|1 wall=0.294 steal=0.00%
+2026-12-13 18:10:31,017 INFO w5_alloc|threads|3.15-jit|1|1 wall=0.428 steal=1.69%
+2026-12-13 18:10:31,678 INFO w5_alloc|interpreters|3.14|1|1 wall=0.443 steal=0.00%
+2026-12-13 18:10:32,171 INFO w2_dict|threads|3.14t|2|1 wall=0.228 steal=0.00%
+2026-12-13 18:10:32,948 INFO w1_cpu|interpreters|3.14|1|1 wall=0.533 steal=3.80%
+2026-12-13 18:10:33,565 INFO w5_alloc|processes|3.14t|2|1 wall=0.261 steal=0.83%
+2026-12-13 18:10:34,308 INFO w4_server|processes|3.15-jit|1|1 wall=0.438 steal=1.33%
+2026-12-13 18:10:34,727 INFO w2_dict|threads|3.15t|1|1 wall=0.181 steal=0.00%
+2026-12-13 18:10:35,257 INFO w4_server|interpreters|3.14|2|1 wall=0.287 steal=1.87%
+2026-12-13 18:10:35,900 INFO w4_server|threads|3.15-jit|1|1 wall=0.451 steal=1.61%
+2026-12-13 18:10:36,818 INFO w4_server|processes|3.15t|1|1 wall=0.562 steal=1.08%
+2026-12-13 18:10:37,554 INFO w5_alloc|processes|3.15t|2|1 wall=0.469 steal=0.68%
+2026-12-13 18:10:37,693 INFO startup_imports|None|3.15|1|1 wall=0.046 steal=0.00%
+2026-12-13 18:10:38,169 INFO w1_cpu|interpreters|3.14|2|1 wall=0.266 steal=2.06%
+2026-12-13 18:10:38,707 INFO w5_alloc|processes|3.15|2|1 wall=0.262 steal=2.88%
+2026-12-13 18:10:39,215 INFO w1_cpu|threads|3.15t|2|1 wall=0.324 steal=0.00%
+2026-12-13 18:10:40,070 INFO w3_numpy|threads|3.15t|1|1 wall=0.494 steal=2.35%
+2026-12-13 18:10:40,487 INFO w1_cpu|threads|3.15-jit|1|1 wall=0.270 steal=2.27%
+2026-12-13 18:10:41,452 INFO w2_queue|processes|3.15|1|1 wall=0.566 steal=0.00%
+2026-12-13 18:10:41,819 INFO w2_dict|threads|3.15|2|1 wall=0.172 steal=2.70%
+2026-12-13 18:10:42,622 INFO w3_numpy|threads|3.14t|1|1 wall=0.468 steal=0.00%
+2026-12-13 18:10:43,080 INFO w4_server|interpreters|3.15|2|1 wall=0.255 steal=1.10%
+2026-12-13 18:10:43,892 INFO w4_server|interpreters|3.15t|1|1 wall=0.551 steal=1.25%
+2026-12-13 18:10:44,671 INFO w1_cpu|processes|3.15|1|1 wall=0.491 steal=1.30%
+2026-12-13 18:10:45,296 INFO w5_alloc|threads|3.15-jit|2|1 wall=0.469 steal=1.57%
+2026-12-13 18:10:46,203 INFO w1_cpu|threads|3.15t|1|1 wall=0.717 steal=1.10%
+2026-12-13 18:10:47,157 INFO w4_server|processes|3.14t|1|1 wall=0.552 steal=0.00%
+2026-12-13 18:10:47,998 INFO w4_server|processes|3.14|1|1 wall=0.514 steal=1.18%
+2026-12-13 18:10:48,293 INFO w2_queue|threads|3.15-jit|1|1 wall=0.124 steal=0.00%
+2026-12-13 18:10:49,014 INFO w1_cpu|interpreters|3.15|1|1 wall=0.513 steal=2.82%
+2026-12-13 18:10:49,571 INFO w1_cpu|processes|3.15|2|1 wall=0.270 steal=1.75%
+2026-12-13 18:10:50,044 INFO w5_alloc|interpreters|3.15|2|1 wall=0.255 steal=1.05%
+2026-12-13 18:10:50,794 INFO w1_cpu|threads|3.14|2|1 wall=0.568 steal=1.96%
+2026-12-13 18:10:51,722 INFO w5_alloc|threads|3.15t|1|1 wall=0.743 steal=0.00%
+2026-12-13 18:10:52,542 INFO w3_numpy|threads|3.15|1|1 wall=0.499 steal=3.66%
+2026-12-13 18:10:53,773 INFO w5_alloc|processes|3.15t|1|1 wall=0.887 steal=0.81%
+2026-12-13 18:10:54,648 INFO w4_server|interpreters|3.14t|1|1 wall=0.591 steal=1.20%
+2026-12-13 18:10:55,080 INFO w2_queue|threads|3.14t|1|1 wall=0.206 steal=2.33%
+2026-12-13 18:10:55,552 INFO w5_alloc|interpreters|3.14|2|1 wall=0.239 steal=1.08%
+2026-12-13 18:10:56,154 INFO w5_alloc|threads|3.15|1|1 wall=0.453 steal=1.64%
+2026-12-13 18:10:56,901 INFO w1_cpu|processes|3.14t|2|1 wall=0.435 steal=0.67%
+2026-12-13 18:10:57,722 INFO w4_server|processes|3.15|1|1 wall=0.505 steal=1.23%
+2026-12-13 18:10:58,294 INFO w1_cpu|interpreters|3.15t|2|1 wall=0.336 steal=0.88%
+2026-12-13 18:10:59,019 INFO w5_alloc|interpreters|3.15t|2|1 wall=0.491 steal=2.03%
+2026-12-13 18:10:59,808 INFO w4_server|threads|3.14t|1|1 wall=0.561 steal=2.44%
+2026-12-13 18:11:00,854 INFO w1_cpu|processes|3.15t|1|1 wall=0.670 steal=1.90%
+2026-12-13 18:11:01,292 INFO w2_dict|threads|3.14t|1|1 wall=0.182 steal=2.33%
+2026-12-13 18:11:01,982 INFO w5_alloc|interpreters|3.14t|1|1 wall=0.449 steal=1.45%
+2026-12-13 18:11:02,499 INFO w5_alloc|processes|3.14|2|1 wall=0.245 steal=0.00%
+2026-12-13 18:11:02,869 INFO w2_dict|threads|3.14|1|1 wall=0.167 steal=0.00%
+2026-12-13 18:11:03,356 INFO w5_alloc|interpreters|3.14t|2|1 wall=0.235 steal=1.98%
+2026-12-13 18:11:03,856 INFO w1_cpu|threads|3.14t|2|1 wall=0.323 steal=0.00%
+2026-12-13 18:11:04,389 INFO w4_server|interpreters|3.15t|2|1 wall=0.285 steal=1.85%
+2026-12-13 18:11:05,431 INFO w2_queue|interpreters|3.15t|2|1 wall=0.651 steal=0.50%
+2026-12-13 18:11:05,812 INFO w2_queue|threads|3.14|2|1 wall=0.187 steal=0.00%
+2026-12-13 18:11:06,144 INFO w2_dict|threads|3.15-jit|2|1 wall=0.135 steal=0.00%
+2026-12-13 18:11:06,512 INFO w2_counter|threads|3.14t|1|1 wall=0.167 steal=2.70%
+2026-12-13 18:11:06,555 INFO startup_bare|None|3.15-jit|1|1 wall=0.014 steal=0.00%
+2026-12-13 18:11:06,687 INFO startup_imports|None|3.15-jit|1|1 wall=0.043 steal=0.00%
+2026-12-13 18:11:07,573 INFO w2_queue|threads|3.14t|2|1 wall=0.617 steal=0.56%
+2026-12-13 18:11:08,272 INFO w4_server|threads|3.15|1|1 wall=0.512 steal=1.45%
+2026-12-13 18:11:08,513 INFO startup_imports|None|3.14t|1|1 wall=0.073 steal=4.17%
+2026-12-13 18:11:09,659 INFO w2_queue|interpreters|3.15t|1|1 wall=0.781 steal=1.79%
+2026-12-13 18:11:10,259 INFO w4_server|processes|3.14t|2|1 wall=0.275 steal=1.69%
+2026-12-13 18:11:11,015 INFO w2_queue|processes|3.15|2|1 wall=0.410 steal=0.68%
+2026-12-13 18:11:11,665 INFO w5_alloc|threads|3.15|2|1 wall=0.507 steal=1.48%
+2026-12-13 18:11:12,152 INFO w2_dict|threads|3.15t|2|1 wall=0.240 steal=0.00%
+2026-12-13 18:11:13,191 INFO w1_cpu|processes|3.14t|1|1 wall=0.651 steal=0.96%
+2026-12-13 18:11:13,821 INFO w1_cpu|threads|3.15|1|1 wall=0.471 steal=0.00%
+2026-12-13 18:11:14,886 INFO w5_alloc|interpreters|3.15t|1|1 wall=0.826 steal=0.94%
+2026-12-13 18:11:15,446 INFO w1_cpu|threads|3.15-jit|2|1 wall=0.396 steal=2.52%
+2026-12-13 18:11:15,795 INFO w2_dict|threads|3.15-jit|1|1 wall=0.138 steal=2.78%
+2026-12-13 18:11:16,518 INFO w5_alloc|interpreters|3.15|1|1 wall=0.491 steal=2.78%
+2026-12-13 18:11:17,130 INFO w5_alloc|threads|3.14|1|1 wall=0.440 steal=0.00%
+2026-12-13 18:11:17,462 INFO w2_queue|threads|3.15|1|1 wall=0.153 steal=2.94%
+2026-12-13 18:11:18,034 INFO w2_counter|processes|3.15|1|1 wall=0.220 steal=0.00%
+2026-12-13 18:11:18,383 INFO w2_counter|threads|3.14|1|1 wall=0.150 steal=0.00%
+2026-12-13 18:11:18,835 INFO w2_counter|threads|3.14t|2|1 wall=0.243 steal=1.14%
+2026-12-13 18:11:19,216 INFO w2_dict|threads|3.14|2|1 wall=0.171 steal=1.30%
+2026-12-13 18:11:19,217 INFO round 2 done in 1.4 min; projected remaining 0.00 h
+2026-12-13 18:11:19,217 INFO finished in 0.05 h

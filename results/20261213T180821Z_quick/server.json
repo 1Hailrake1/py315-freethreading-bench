@@ -1,0 +1,14 @@
+{
+ "provider": "",
+ "plan": "",
+ "region": "",
+ "cpu": "",
+ "vcpu": 16,
+ "dedicated_vcpu": null,
+ "ram_gb": 16,
+ "disk": "",
+ "os": "",
+ "price_per_hour": "",
+ "currency": "",
+ "notes": ""
+}

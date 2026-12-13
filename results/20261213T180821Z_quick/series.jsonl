@@ -1,0 +1,2 @@
+{"round": 0, "end_utc": "2026-12-13T18:09:55.789740+00:00", "duration_s": 83.51951003074646, "runs": 138, "cpus": [0, 1], "steal_jiffies": 136, "total_jiffies": 16756, "steal_pct": 0.811649558367152}
+{"round": 1, "end_utc": "2026-12-13T18:11:19.216856+00:00", "duration_s": 83.42587900161743, "runs": 138, "cpus": [0, 1], "steal_jiffies": 149, "total_jiffies": 16736, "steal_pct": 0.8902963671128107}

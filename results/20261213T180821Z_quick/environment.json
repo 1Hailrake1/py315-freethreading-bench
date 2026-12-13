@@ -1,0 +1,366 @@
+{
+ "collected_utc": "2026-12-13T18:08:21.371991+00:00",
+ "uname": {
+  "system": "Linux",
+  "release": "6.18.44-fc-v1607",
+  "version": "#1 SMP PREEMPT_DYNAMIC @0",
+  "machine": "x86_64"
+ },
+ "os_release": "PRETTY_NAME=\"Ubuntu 24.04.5 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"24.04\"\nVERSION=\"24.04.5 LTS (Noble Numbat)\"\nVERSION_CODENAME=noble\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=noble\nLOGO=ubuntu-logo",
+ "lscpu": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           52 bits physical, 57 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  4\nOn-line CPU(s) list:                     0-3\nVendor ID:                               GenuineIntel\nModel name:                              Intel(R) Xeon(R) Processor @ 2.10GHz\nCPU family:                              6\nModel:                                   207\nThread(s) per core:                      1\nCore(s) per socket:                      4\nSocket(s):                               1\nStepping:                                2\nBogoMIPS:                                4200.00\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch cpuid_fault ssbd ibrs ibpb stibp ibrs_enhanced fsgsbase tsc_adjust bmi1 hle avx2 smep bmi2 erms invpcid rtm avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx_vnni avx512_bf16 wbnoinvd arat avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid cldemote movdiri movdir64b fsrm md_clear serialize tsxldtrk amx_bf16 avx512_fp16 amx_tile amx_int8 arch_capabilities\nHypervisor vendor:                       KVM\nVirtualization type:                     full\nL1d cache:                               192 KiB (4 instances)\nL1i cache:                               128 KiB (4 instances)\nL2 cache:                                8 MiB (4 instances)\nL3 cache:                                260 MiB (1 instance)\nNUMA node(s):                            1\nNUMA node0 CPU(s):                       0-3\nVulnerability Gather data sampling:      Not affected\nVulnerability Ghostwrite:                Not affected\nVulnerability Indirect target selection: Not affected\nVulnerability Itlb multihit:             Not affected\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Not affected\nVulnerability Old microcode:             Not affected\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Not affected\nVulnerability Spec rstack overflow:      Not affected\nVulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; PBRSB-eIBRS SW sequence; BHI Vulnerable\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Not affected\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Not affected",
+ "lscpu_json": "{\n   \"lscpu\": [\n      {\n         \"field\": \"Architecture:\",\n         \"data\": \"x86_64\"\n      },{\n         \"field\": \"CPU op-mode(s):\",\n         \"data\": \"32-bit, 64-bit\"\n      },{\n         \"field\": \"Address sizes:\",\n         \"data\": \"52 bits physical, 57 bits virtual\"\n      },{\n         \"field\": \"Byte Order:\",\n         \"data\": \"Little Endian\"\n      },{\n         \"field\": \"CPU(s):\",\n         \"data\": \"4\"\n      },{\n         \"field\": \"On-line CPU(s) list:\",\n         \"data\": \"0-3\"\n      },{\n         \"field\": \"Vendor ID:\",\n         \"data\": \"GenuineIntel\"\n      },{\n         \"field\": \"Model name:\",\n         \"data\": \"Intel(R) Xeon(R) Processor @ 2.10GHz\"\n      },{\n         \"field\": \"CPU family:\",\n         \"data\": \"6\"\n      },{\n         \"field\": \"Model:\",\n         \"data\": \"207\"\n      },{\n         \"field\": \"Thread(s) per core:\",\n         \"data\": \"1\"\n      },{\n         \"field\": \"Core(s) per socket:\",\n         \"data\": \"4\"\n      },{\n         \"field\": \"Socket(s):\",\n         \"data\": \"1\"\n      },{\n         \"field\": \"Stepping:\",\n         \"data\": \"2\"\n      },{\n         \"field\": \"BogoMIPS:\",\n         \"data\": \"4200.00\"\n      },{\n         \"field\": \"Flags:\",\n         \"data\": \"fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch cpuid_fault ssbd ibrs ibpb stibp ibrs_enhanced fsgsbase tsc_adjust bmi1 hle avx2 smep bmi2 erms invpcid rtm avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx_vnni avx512_bf16 wbnoinvd arat avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid cldemote movdiri movdir64b fsrm md_clear serialize tsxldtrk amx_bf16 avx512_fp16 amx_tile amx_int8 arch_capabilities\"\n      },{\n         \"field\": \"Hypervisor vendor:\",\n         \"data\": \"KVM\"\n      },{\n         \"field\": \"Virtualization type:\",\n         \"data\": \"full\"\n      },{\n         \"field\": \"L1d cache:\",\n         \"data\": \"192 KiB (4 instances)\"\n      },{\n         \"field\": \"L1i cache:\",\n         \"data\": \"128 KiB (4 instances)\"\n      },{\n         \"field\": \"L2 cache:\",\n         \"data\": \"8 MiB (4 instances)\"\n      },{\n         \"field\": \"L3 cache:\",\n         \"data\": \"260 MiB (1 instance)\"\n      },{\n         \"field\": \"NUMA node(s):\",\n         \"data\": \"1\"\n      },{\n         \"field\": \"NUMA node0 CPU(s):\",\n         \"data\": \"0-3\"\n      },{\n         \"field\": \"Vulnerability Gather data sampling:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Ghostwrite:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Indirect target selection:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Itlb multihit:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability L1tf:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Mds:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Meltdown:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Mmio stale data:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Old microcode:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Reg file data sampling:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Retbleed:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Spec rstack overflow:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Spec store bypass:\",\n         \"data\": \"Mitigation; Speculative Store Bypass disabled via prctl\"\n      },{\n         \"field\": \"Vulnerability Spectre v1:\",\n         \"data\": \"Mitigation; usercopy/swapgs barriers and __user pointer sanitization\"\n      },{\n         \"field\": \"Vulnerability Spectre v2:\",\n         \"data\": \"Mitigation; Enhanced / Automatic IBRS; IBPB conditional; PBRSB-eIBRS SW sequence; BHI Vulnerable\"\n      },{\n         \"field\": \"Vulnerability Srbds:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Tsa:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Tsx async abort:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Vmscape:\",\n         \"data\": \"Not affected\"\n      }\n   ]\n}",
+ "lscpu_topology": "# The following is the parsable format, which can be fed to other\n# programs. Each different item in every column has an unique ID\n# starting usually from zero.\n# CPU,Core,Socket,Node\n0,0,0,0\n1,1,0,0\n2,2,0,0\n3,3,0,0",
+ "nproc": "2",
+ "os_cpu_count": 4,
+ "sched_affinity": [
+  0,
+  1
+ ],
+ "cpu_order": [
+  0,
+  1
+ ],
+ "topology": [
+  {
+   "cpu": 0,
+   "core_id": "0",
+   "package_id": "0",
+   "siblings": "0"
+  },
+  {
+   "cpu": 1,
+   "core_id": "1",
+   "package_id": "0",
+   "siblings": "1"
+  },
+  {
+   "cpu": 2,
+   "core_id": "2",
+   "package_id": "0",
+   "siblings": "2"
+  },
+  {
+   "cpu": 3,
+   "core_id": "3",
+   "package_id": "0",
+   "siblings": "3"
+  }
+ ],
+ "smt_active": "0",
+ "smt_control": "notsupported",
+ "virtualization": "docker",
+ "governor": "unavailable (no cpufreq in guest)",
+ "cpuinfo_first": "processor\t: 0\nvendor_id\t: GenuineIntel\ncpu family\t: 6\nmodel\t\t: 207\nmodel name\t: Intel(R) Xeon(R) Processor @ 2.10GHz\nstepping\t: 2\nmicrocode\t: 0x1\ncpu MHz\t\t: 2100.000\ncache size\t: 266240 KB\nphysical id\t: 0\nsiblings\t: 4\ncore id\t\t: 0\ncpu cores\t: 4\napicid\t\t: 0\ninitial apicid\t: 0\nfpu\t\t: yes\nfpu_exception\t: yes\ncpuid level\t: 32\nwp\t\t: yes\nflags\t\t: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch cpuid_fault ssbd ibrs ibpb stibp ibrs_enhanced fsgsbase tsc_adjust bmi1 hle avx2 smep bmi2 erms invpcid rtm avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx_vnni avx512_bf16 wbnoinvd arat avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid cldemote movdiri movdir64b fsrm md_clear serialize tsxldtrk amx_bf16 avx512_fp16 amx_tile amx_int8 arch_capabilities\nbugs\t\t: spectre_v1 spectre_v2 spec_store_bypass swapgs eibrs_pbrsb bhi ibpb_no_ret spectre_v2_user\nbogomips\t: 4200.00\nclflush size\t: 64\ncache_alignment\t: 64\naddress sizes\t: 52 bits physical, 57 bits virtual\npower management:",
+ "meminfo": "MemTotal:       16473224 kB\nMemFree:        15977696 kB\nMemAvailable:   16063492 kB\nBuffers:            1924 kB\nCached:           270732 kB\nSwapCached:            0 kB\nActive:            74152 kB\nInactive:         267696 kB\nActive(anon):         84 kB\nInactive(anon):    85296 kB\nActive(file):      74068 kB\nInactive(file):   182400 kB\nUnevictable:       17684 kB\nMlocked:           12924 kB\nSwapTotal:             0 kB\nSwapFree:              0 kB\nZswap:                 0 kB\nZswapped:              0 kB\nDirty:               412 kB\nWriteback:             4 kB\nAnonPages:         87056 kB\nMapped:           191708 kB\nShmem:             16152 kB\nKReclaimable:      73964 kB\nSlab:             100956 kB\nSReclaimable:      73964 kB\nSUnreclaim:        26992 kB\nKernelStack:        2416 kB\nPageTables:         2560 kB\nSecPageTables:         0 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:     8236612 kB\nCommitted_AS:     579868 kB\nVmallocTotal:   34359738367 kB\nVmallocUsed:        7200 kB\nVmallocChunk:          0 kB\nPercpu:             1104 kB\nAnonHugePages:         0 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:         0 kB\nFilePmdMapped:         0 kB\nBalloon:               0 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugePages_Rsvd:        0\nHugePages_Surp:        0\nHugepagesize:       2048 kB\nHugetlb:               0 kB\nDirectMap4k:       20480 kB\nDirectMap2M:     2076672 kB\nDirectMap1G:    16777216 kB",
+ "thp": "always [madvise] never",
+ "kernel_cmdline": "mitigations=auto,no_guest_host,no_guest_guest console=ttyS0 quiet reboot=k panic=1 nomodule random.trust_cpu=1 swiotlb=noforce psi=1 nvproxy.enable=1 page_reporting.page_reporting_order=11 deferred_init=lazy ipv6.disable=1 ext4.order_tree_blocks=1 rcupdate.rcu_cpu_stall_cputime=1 sched_leap_ms=250 dhash_entries=131072 ihash_entries=65536 rdinit=/process_api -- --firecracker-init --addr 0.0.0.0:2024 --max-ws-buffer-size 32768 --block-local-connections --log-vsock-port 5002 --control-vsock-port 5001 --listen-vsock-port 2024 --tcp-readiness-only",
+ "vulnerabilities": {
+  "gather_data_sampling": "Not affected",
+  "ghostwrite": "Not affected",
+  "indirect_target_selection": "Not affected",
+  "itlb_multihit": "Not affected",
+  "l1tf": "Not affected",
+  "mds": "Not affected",
+  "meltdown": "Not affected",
+  "mmio_stale_data": "Not affected",
+  "old_microcode": "Not affected",
+  "reg_file_data_sampling": "Not affected",
+  "retbleed": "Not affected",
+  "spec_rstack_overflow": "Not affected",
+  "spec_store_bypass": "Mitigation: Speculative Store Bypass disabled via prctl",
+  "spectre_v1": "Mitigation: usercopy/swapgs barriers and __user pointer sanitization",
+  "spectre_v2": "Mitigation: Enhanced / Automatic IBRS; IBPB: conditional; PBRSB-eIBRS: SW sequence; BHI: Vulnerable",
+  "srbds": "Not affected",
+  "tsa": "Not affected",
+  "tsx_async_abort": "Not affected",
+  "vmscape": "Not affected"
+ },
+ "loadavg": "0.00 0.39 0.57 1/149 9668",
+ "uv_version": "uv 0.13.15 (x86_64-unknown-linux-gnu)",
+ "uv_lock_sha256": "1253cfaacf8f139f008e7f84150ddbee3ce41054d2459da4dd3152a178f4412a",
+ "runner_python": "3.15.3 (main, Dec 11 2026, 14:16:08) [Clang 23.1.3 ]",
+ "common_env": {
+  "OPENBLAS_NUM_THREADS": "1",
+  "OMP_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "PYTHONHASHSEED": "0"
+ },
+ "interpreters": {
+  "3.15": {
+   "label": "3.15",
+   "uv_request": "3.15.3",
+   "venv": ".venvs/3.15",
+   "env": {
+    "PYTHON_JIT": "0"
+   },
+   "python_VV": "Python 3.15.3 (main, Dec 11 2026, 14:16:08) [Clang 23.1.3 ]",
+   "realpath": "/root/.local/share/uv/python/cpython-3.15.3-linux-x86_64-gnu/bin/python3.15",
+   "probe": {
+    "sys_version": "3.15.3 (main, Dec 11 2026, 14:16:08) [Clang 23.1.3 ]",
+    "executable": "/home/user/py315-freethreading-bench/.venvs/3.15/bin/python",
+    "base_prefix": "/root/.local/share/uv/python/cpython-3.15.3-linux-x86_64-gnu",
+    "sysconfig": {
+     "Py_GIL_DISABLED": 0,
+     "Py_DEBUG": 0,
+     "Py_ENABLE_SHARED": 1,
+     "CONFIG_ARGS": "'--build=x86_64-unknown-linux-gnu' '--host=x86_64-unknown-linux-gnu' '--prefix=/install' '--with-openssl=/tools/deps' '--with-system-expat' '--without-ensurepip' '--with-readline=editline' '--with-tail-call-interp' '--with-system-libmpdec' 'MODULE_BUILDTYPE=shared' '--enable-loadable-sqlite-extensions' '--enable-static-libpython-for-interpreter' '--enable-shared' '--with-mimalloc' '--enable-optimizations' '--enable-bolt' '--enable-experimental-jit=yes-off' '--with-lto=full' '--with-build-python=/tools/host/bin/python3.15' 'ac_cv_func_explicit_bzero=no' '--with-dbmliborder=bdb' 'build_alias=x86_64-unknown-linux-gnu' 'host_alias=x86_64-unknown-linux-gnu' 'PKG_CONFIG=pkg-config --static' 'PKG_CONFIG_PATH=/tools/deps/share/pkgconfig:/tools/deps/lib/pkgconfig' 'PKG_CONFIG_LIBDIR=/tools/deps/share/pkgconfig:/tools/deps/lib/pkgconfig' 'CC=clang' 'CFLAGS= -O3 -fstack-protector -fstack-clash-protection -U_FORTIFY_SOURCE -D_FORTIFY_SOURCE=2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fPIC ' 'LDFLAGS= -Wl,-z,noexecstack -Wl,-z,relro -Wl,-z,now -Wl,--build-id=sha1 -Wl,--exclude-libs,ALL' 'CPPFLAGS= -O3 -fstack-protector -fstack-clash-protection -U_FORTIFY_SOURCE -D_FORTIFY_SOURCE=2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fPIC ' 'PROFILE_TASK=-m test --pgo -j 4 --ignore test.test_bytes.BytesTest.test_from_format' 'BOLT_COMMON_FLAGS=-update-debug-sections -skip-funcs=_Py_trampoline_func_.*,RC4_options/1,sha256_update/.*,sha512_update/.*,PyBlake2_blake2b_compress/.*,PyBlake2_blake2s_compress/.*,update_block.*' 'BOLT_APPLY_FLAGS=-update-debug-sections -skip-funcs=_Py_trampoline_func_.*,RC4_options/1,sha256_update/.*,sha512_update/.*,PyBlake2_blake2b_compress/.*,PyBlake2_blake2s_compress/.*,update_block.* -reorder-blocks=ext-tsp -reorder-functions=cdsort -split-functions -split-strategy=cdsplit -icf=safe -inline-all -split-eh -reorder-functions-use-hot-size -peepholes=none -jump-tables=aggressive -inline-ap -indirect-call-promotion=all -dyno-stats -frame-opt=hot'",
+     "CC": "cc -pthread",
+     "CFLAGS": "-fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fno-strict-overflow -Wsign-compare -Wunreachable-code -DNDEBUG -g -O3 -Wall -O3 -fstack-protector -fstack-clash-protection -U_FORTIFY_SOURCE -D_FORTIFY_SOURCE=2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fPIC",
+     "OPT": "-DNDEBUG -g -O3 -Wall",
+     "PY_CFLAGS_NODIST": "-fno-semantic-interposition -flto=full -fno-pie -std=c11 -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -Wstrict-prototypes -Werror=implicit-function-declaration -fvisibility=hidden -D_Py_TIER2=3 -D_Py_JIT -fprofile-instr-use=/build/Python-3.15.3/code.profclangd -I./Include/internal -I./Include/internal/mimalloc",
+     "LDFLAGS": "-Wl,-z,noexecstack -Wl,-z,relro -Wl,-z,now -Wl,--build-id=sha1 -Wl,--exclude-libs,ALL",
+     "SOABI": "cpython-315-x86_64-linux-gnu",
+     "HOST_GNU_TYPE": "x86_64-unknown-linux-gnu",
+     "MULTIARCH": "x86_64-linux-gnu",
+     "WITH_MIMALLOC": 1
+    },
+    "gil_enabled": true,
+    "default_start_method": "forkserver",
+    "cpu_count": 4,
+    "jit_available": true,
+    "jit_enabled": false,
+    "concurrent_interpreters": true,
+    "numpy_version": "2.5.5",
+    "gil_enabled_after_numpy": true,
+    "numpy_blas": {
+     "name": "scipy-openblas",
+     "found": true,
+     "version": "0.3.34.237.2",
+     "detection method": "pkgconfig",
+     "include directory": "/opt/_internal/cpython-3.15.2/lib/python3.15/site-packages/scipy_openblas64/include",
+     "lib directory": "/opt/_internal/cpython-3.15.2/lib/python3.15/site-packages/scipy_openblas64/lib",
+     "openblas configuration": "OpenBLAS 0.3.34.237.2  USE64BITINT DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+     "pc file directory": "/project/.openblas"
+    }
+   },
+   "packages": [
+    "iniconfig==2.3.1",
+    "numpy==2.5.5",
+    "packaging==26.4",
+    "pluggy==1.7.0",
+    "pygments==2.21.0",
+    "pytest==9.2.0"
+   ]
+  },
+  "3.15-jit": {
+   "label": "3.15-jit",
+   "uv_request": "3.15.3",
+   "venv": ".venvs/3.15",
+   "env": {
+    "PYTHON_JIT": "1"
+   },
+   "python_VV": "Python 3.15.3 (main, Dec 11 2026, 14:16:08) [Clang 23.1.3 ]",
+   "realpath": "/root/.local/share/uv/python/cpython-3.15.3-linux-x86_64-gnu/bin/python3.15",
+   "probe": {
+    "sys_version": "3.15.3 (main, Dec 11 2026, 14:16:08) [Clang 23.1.3 ]",
+    "executable": "/home/user/py315-freethreading-bench/.venvs/3.15/bin/python",
+    "base_prefix": "/root/.local/share/uv/python/cpython-3.15.3-linux-x86_64-gnu",
+    "sysconfig": {
+     "Py_GIL_DISABLED": 0,
+     "Py_DEBUG": 0,
+     "Py_ENABLE_SHARED": 1,
+     "CONFIG_ARGS": "'--build=x86_64-unknown-linux-gnu' '--host=x86_64-unknown-linux-gnu' '--prefix=/install' '--with-openssl=/tools/deps' '--with-system-expat' '--without-ensurepip' '--with-readline=editline' '--with-tail-call-interp' '--with-system-libmpdec' 'MODULE_BUILDTYPE=shared' '--enable-loadable-sqlite-extensions' '--enable-static-libpython-for-interpreter' '--enable-shared' '--with-mimalloc' '--enable-optimizations' '--enable-bolt' '--enable-experimental-jit=yes-off' '--with-lto=full' '--with-build-python=/tools/host/bin/python3.15' 'ac_cv_func_explicit_bzero=no' '--with-dbmliborder=bdb' 'build_alias=x86_64-unknown-linux-gnu' 'host_alias=x86_64-unknown-linux-gnu' 'PKG_CONFIG=pkg-config --static' 'PKG_CONFIG_PATH=/tools/deps/share/pkgconfig:/tools/deps/lib/pkgconfig' 'PKG_CONFIG_LIBDIR=/tools/deps/share/pkgconfig:/tools/deps/lib/pkgconfig' 'CC=clang' 'CFLAGS= -O3 -fstack-protector -fstack-clash-protection -U_FORTIFY_SOURCE -D_FORTIFY_SOURCE=2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fPIC ' 'LDFLAGS= -Wl,-z,noexecstack -Wl,-z,relro -Wl,-z,now -Wl,--build-id=sha1 -Wl,--exclude-libs,ALL' 'CPPFLAGS= -O3 -fstack-protector -fstack-clash-protection -U_FORTIFY_SOURCE -D_FORTIFY_SOURCE=2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fPIC ' 'PROFILE_TASK=-m test --pgo -j 4 --ignore test.test_bytes.BytesTest.test_from_format' 'BOLT_COMMON_FLAGS=-update-debug-sections -skip-funcs=_Py_trampoline_func_.*,RC4_options/1,sha256_update/.*,sha512_update/.*,PyBlake2_blake2b_compress/.*,PyBlake2_blake2s_compress/.*,update_block.*' 'BOLT_APPLY_FLAGS=-update-debug-sections -skip-funcs=_Py_trampoline_func_.*,RC4_options/1,sha256_update/.*,sha512_update/.*,PyBlake2_blake2b_compress/.*,PyBlake2_blake2s_compress/.*,update_block.* -reorder-blocks=ext-tsp -reorder-functions=cdsort -split-functions -split-strategy=cdsplit -icf=safe -inline-all -split-eh -reorder-functions-use-hot-size -peepholes=none -jump-tables=aggressive -inline-ap -indirect-call-promotion=all -dyno-stats -frame-opt=hot'",
+     "CC": "cc -pthread",
+     "CFLAGS": "-fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fno-strict-overflow -Wsign-compare -Wunreachable-code -DNDEBUG -g -O3 -Wall -O3 -fstack-protector -fstack-clash-protection -U_FORTIFY_SOURCE -D_FORTIFY_SOURCE=2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fPIC",
+     "OPT": "-DNDEBUG -g -O3 -Wall",
+     "PY_CFLAGS_NODIST": "-fno-semantic-interposition -flto=full -fno-pie -std=c11 -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -Wstrict-prototypes -Werror=implicit-function-declaration -fvisibility=hidden -D_Py_TIER2=3 -D_Py_JIT -fprofile-instr-use=/build/Python-3.15.3/code.profclangd -I./Include/internal -I./Include/internal/mimalloc",
+     "LDFLAGS": "-Wl,-z,noexecstack -Wl,-z,relro -Wl,-z,now -Wl,--build-id=sha1 -Wl,--exclude-libs,ALL",
+     "SOABI": "cpython-315-x86_64-linux-gnu",
+     "HOST_GNU_TYPE": "x86_64-unknown-linux-gnu",
+     "MULTIARCH": "x86_64-linux-gnu",
+     "WITH_MIMALLOC": 1
+    },
+    "gil_enabled": true,
+    "default_start_method": "forkserver",
+    "cpu_count": 4,
+    "jit_available": true,
+    "jit_enabled": true,
+    "concurrent_interpreters": true,
+    "numpy_version": "2.5.5",
+    "gil_enabled_after_numpy": true,
+    "numpy_blas": {
+     "name": "scipy-openblas",
+     "found": true,
+     "version": "0.3.34.237.2",
+     "detection method": "pkgconfig",
+     "include directory": "/opt/_internal/cpython-3.15.2/lib/python3.15/site-packages/scipy_openblas64/include",
+     "lib directory": "/opt/_internal/cpython-3.15.2/lib/python3.15/site-packages/scipy_openblas64/lib",
+     "openblas configuration": "OpenBLAS 0.3.34.237.2  USE64BITINT DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+     "pc file directory": "/project/.openblas"
+    }
+   },
+   "packages": [
+    "iniconfig==2.3.1",
+    "numpy==2.5.5",
+    "packaging==26.4",
+    "pluggy==1.7.0",
+    "pygments==2.21.0",
+    "pytest==9.2.0"
+   ]
+  },
+  "3.15t": {
+   "label": "3.15t",
+   "uv_request": "3.15.3t",
+   "venv": ".venvs/3.15t",
+   "env": {},
+   "python_VV": "Python 3.15.3 free-threading build (main, Dec 11 2026, 14:18:09) [Clang 23.1.3 ]",
+   "realpath": "/root/.local/share/uv/python/cpython-3.15.3+freethreaded-linux-x86_64-gnu/bin/python3.15t",
+   "probe": {
+    "sys_version": "3.15.3 free-threading build (main, Dec 11 2026, 14:18:09) [Clang 23.1.3 ]",
+    "executable": "/home/user/py315-freethreading-bench/.venvs/3.15t/bin/python",
+    "base_prefix": "/root/.local/share/uv/python/cpython-3.15.3+freethreaded-linux-x86_64-gnu",
+    "sysconfig": {
+     "Py_GIL_DISABLED": 1,
+     "Py_DEBUG": 0,
+     "Py_ENABLE_SHARED": 1,
+     "CONFIG_ARGS": "'--build=x86_64-unknown-linux-gnu' '--host=x86_64-unknown-linux-gnu' '--prefix=/install' '--with-openssl=/tools/deps' '--with-system-expat' '--without-ensurepip' '--with-readline=editline' '--with-tail-call-interp' '--with-system-libmpdec' 'MODULE_BUILDTYPE=shared' '--enable-loadable-sqlite-extensions' '--enable-static-libpython-for-interpreter' '--enable-shared' '--with-mimalloc' '--disable-gil' '--enable-optimizations' '--enable-bolt' '--with-lto=full' '--with-build-python=/tools/host/bin/python3.15' 'ac_cv_func_explicit_bzero=no' '--with-dbmliborder=bdb' 'build_alias=x86_64-unknown-linux-gnu' 'host_alias=x86_64-unknown-linux-gnu' 'PKG_CONFIG=pkg-config --static' 'PKG_CONFIG_PATH=/tools/deps/share/pkgconfig:/tools/deps/lib/pkgconfig' 'PKG_CONFIG_LIBDIR=/tools/deps/share/pkgconfig:/tools/deps/lib/pkgconfig' 'CC=clang' 'CFLAGS= -O3 -fstack-protector -fstack-clash-protection -U_FORTIFY_SOURCE -D_FORTIFY_SOURCE=2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fPIC ' 'LDFLAGS= -Wl,-z,noexecstack -Wl,-z,relro -Wl,-z,now -Wl,--build-id=sha1 -Wl,--exclude-libs,ALL' 'CPPFLAGS= -O3 -fstack-protector -fstack-clash-protection -U_FORTIFY_SOURCE -D_FORTIFY_SOURCE=2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fPIC ' 'PROFILE_TASK=-m test --pgo -j 4 --ignore test.test_bytes.BytesTest.test_from_format' 'BOLT_COMMON_FLAGS=-update-debug-sections -skip-funcs=_Py_trampoline_func_.*,RC4_options/1,sha256_update/.*,sha512_update/.*,PyBlake2_blake2b_compress/.*,PyBlake2_blake2s_compress/.*,update_block.*' 'BOLT_APPLY_FLAGS=-update-debug-sections -skip-funcs=_Py_trampoline_func_.*,RC4_options/1,sha256_update/.*,sha512_update/.*,PyBlake2_blake2b_compress/.*,PyBlake2_blake2s_compress/.*,update_block.* -reorder-blocks=ext-tsp -reorder-functions=cdsort -split-functions -split-strategy=cdsplit -icf=safe -inline-all -split-eh -reorder-functions-use-hot-size -peepholes=none -jump-tables=aggressive -inline-ap -indirect-call-promotion=all -dyno-stats -frame-opt=hot'",
+     "CC": "cc -pthread",
+     "CFLAGS": "-fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fno-strict-overflow -Wsign-compare -Wunreachable-code -DNDEBUG -g -O3 -Wall -O3 -fstack-protector -fstack-clash-protection -U_FORTIFY_SOURCE -D_FORTIFY_SOURCE=2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fPIC",
+     "OPT": "-DNDEBUG -g -O3 -Wall",
+     "PY_CFLAGS_NODIST": "-fno-semantic-interposition -flto=full -fno-pie -std=c11 -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -Wstrict-prototypes -Werror=implicit-function-declaration -fvisibility=hidden -fprofile-instr-use=/build/Python-3.15.3/code.profclangd -I./Include/internal -I./Include/internal/mimalloc",
+     "LDFLAGS": "-Wl,-z,noexecstack -Wl,-z,relro -Wl,-z,now -Wl,--build-id=sha1 -Wl,--exclude-libs,ALL",
+     "SOABI": "cpython-315t-x86_64-linux-gnu",
+     "HOST_GNU_TYPE": "x86_64-unknown-linux-gnu",
+     "MULTIARCH": "x86_64-linux-gnu",
+     "WITH_MIMALLOC": 1
+    },
+    "gil_enabled": false,
+    "default_start_method": "forkserver",
+    "cpu_count": 4,
+    "jit_available": false,
+    "jit_enabled": false,
+    "concurrent_interpreters": true,
+    "numpy_version": "2.5.5",
+    "gil_enabled_after_numpy": false,
+    "numpy_blas": {
+     "name": "scipy-openblas",
+     "found": true,
+     "version": "0.3.34.237.2",
+     "detection method": "pkgconfig",
+     "include directory": "/opt/_internal/cpython-3.15.2-nogil/lib/python3.15t/site-packages/scipy_openblas64/include",
+     "lib directory": "/opt/_internal/cpython-3.15.2-nogil/lib/python3.15t/site-packages/scipy_openblas64/lib",
+     "openblas configuration": "OpenBLAS 0.3.34.237.2  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+     "pc file directory": "/project/.openblas"
+    }
+   },
+   "packages": [
+    "iniconfig==2.3.1",
+    "numpy==2.5.5",
+    "packaging==26.4",
+    "pluggy==1.7.0",
+    "pygments==2.21.0",
+    "pytest==9.2.0"
+   ]
+  },
+  "3.14": {
+   "label": "3.14",
+   "uv_request": "3.14.11",
+   "venv": ".venvs/3.14",
+   "env": {
+    "PYTHON_JIT": "0"
+   },
+   "python_VV": "Python 3.14.11 (main, Dec 11 2026, 14:43:08) [Clang 23.1.3 ]",
+   "realpath": "/root/.local/share/uv/python/cpython-3.14.11-linux-x86_64-gnu/bin/python3.14",
+   "probe": {
+    "sys_version": "3.14.11 (main, Dec 11 2026, 14:43:08) [Clang 23.1.3 ]",
+    "executable": "/home/user/py315-freethreading-bench/.venvs/3.14/bin/python",
+    "base_prefix": "/root/.local/share/uv/python/cpython-3.14.11-linux-x86_64-gnu",
+    "sysconfig": {
+     "Py_GIL_DISABLED": 0,
+     "Py_DEBUG": 0,
+     "Py_ENABLE_SHARED": 1,
+     "CONFIG_ARGS": "'--build=x86_64-unknown-linux-gnu' '--host=x86_64-unknown-linux-gnu' '--prefix=/install' '--with-openssl=/tools/deps' '--with-system-expat' '--without-ensurepip' '--with-readline=editline' '--with-tail-call-interp' '--with-system-libmpdec' 'MODULE_BUILDTYPE=shared' '--enable-loadable-sqlite-extensions' '--enable-static-libpython-for-interpreter' '--enable-shared' '--with-mimalloc' '--enable-optimizations' '--enable-bolt' '--enable-experimental-jit=yes-off' '--with-lto=full' '--with-build-python=/tools/host/bin/python3.14' 'ac_cv_func_explicit_bzero=no' '--with-dbmliborder=bdb' 'build_alias=x86_64-unknown-linux-gnu' 'host_alias=x86_64-unknown-linux-gnu' 'PKG_CONFIG=pkg-config --static' 'PKG_CONFIG_PATH=/tools/deps/share/pkgconfig:/tools/deps/lib/pkgconfig' 'PKG_CONFIG_LIBDIR=/tools/deps/share/pkgconfig:/tools/deps/lib/pkgconfig' 'CC=clang' 'CFLAGS= -O3 -fstack-protector -fstack-clash-protection -U_FORTIFY_SOURCE -D_FORTIFY_SOURCE=2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fPIC ' 'LDFLAGS= -Wl,-z,noexecstack -Wl,-z,relro -Wl,-z,now -Wl,--build-id=sha1 -Wl,--exclude-libs,ALL' 'CPPFLAGS= -O3 -fstack-protector -fstack-clash-protection -U_FORTIFY_SOURCE -D_FORTIFY_SOURCE=2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fPIC ' 'PROFILE_TASK=-m test --pgo -j 4 --ignore test.test_bytes.BytesTest.test_from_format' 'BOLT_COMMON_FLAGS=-update-debug-sections -skip-funcs=_Py_trampoline_func_.*,RC4_options/1,sha256_update/.*,sha512_update/.*,PyBlake2_blake2b_compress/.*,PyBlake2_blake2s_compress/.*,update_block.*' 'BOLT_APPLY_FLAGS=-update-debug-sections -skip-funcs=_Py_trampoline_func_.*,RC4_options/1,sha256_update/.*,sha512_update/.*,PyBlake2_blake2b_compress/.*,PyBlake2_blake2s_compress/.*,update_block.* -reorder-blocks=ext-tsp -reorder-functions=cdsort -split-functions -split-strategy=cdsplit -icf=safe -inline-all -split-eh -reorder-functions-use-hot-size -peepholes=none -jump-tables=aggressive -inline-ap -indirect-call-promotion=all -dyno-stats -frame-opt=hot'",
+     "CC": "cc -pthread",
+     "CFLAGS": "-fno-strict-overflow -Wsign-compare -Wunreachable-code -DNDEBUG -g -O3 -Wall -O3 -fstack-protector -fstack-clash-protection -U_FORTIFY_SOURCE -D_FORTIFY_SOURCE=2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fPIC",
+     "OPT": "-DNDEBUG -g -O3 -Wall",
+     "PY_CFLAGS_NODIST": "-fno-semantic-interposition -flto=full -g -fno-pie -std=c11 -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -Wstrict-prototypes -Werror=implicit-function-declaration -fvisibility=hidden -D_Py_TIER2=3 -D_Py_JIT -fprofile-instr-use=/build/Python-3.14.11/code.profclangd -I./Include/internal -I./Include/internal/mimalloc",
+     "LDFLAGS": "-Wl,-z,noexecstack -Wl,-z,relro -Wl,-z,now -Wl,--build-id=sha1 -Wl,--exclude-libs,ALL",
+     "SOABI": "cpython-314-x86_64-linux-gnu",
+     "HOST_GNU_TYPE": "x86_64-unknown-linux-gnu",
+     "MULTIARCH": "x86_64-linux-gnu",
+     "WITH_MIMALLOC": 1
+    },
+    "gil_enabled": true,
+    "default_start_method": "forkserver",
+    "cpu_count": 4,
+    "jit_available": true,
+    "jit_enabled": false,
+    "concurrent_interpreters": true,
+    "numpy_version": "2.5.5",
+    "gil_enabled_after_numpy": true,
+    "numpy_blas": {
+     "name": "scipy-openblas",
+     "found": true,
+     "version": "0.3.34.237.2",
+     "detection method": "pkgconfig",
+     "include directory": "/opt/_internal/cpython-3.14.10/lib/python3.14/site-packages/scipy_openblas64/include",
+     "lib directory": "/opt/_internal/cpython-3.14.10/lib/python3.14/site-packages/scipy_openblas64/lib",
+     "openblas configuration": "OpenBLAS 0.3.34.237.2  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+     "pc file directory": "/project/.openblas"
+    }
+   },
+   "packages": [
+    "iniconfig==2.3.1",
+    "numpy==2.5.5",
+    "packaging==26.4",
+    "pluggy==1.7.0",
+    "pygments==2.21.0",
+    "pytest==9.2.0"
+   ]
+  },
+  "3.14t": {
+   "label": "3.14t",
+   "uv_request": "3.14.11t",
+   "venv": ".venvs/3.14t",
+   "env": {},
+   "python_VV": "Python 3.14.11 free-threading build (main, Dec 11 2026, 14:40:22) [Clang 23.1.3 ]",
+   "realpath": "/root/.local/share/uv/python/cpython-3.14.11+freethreaded-linux-x86_64-gnu/bin/python3.14t",
+   "probe": {
+    "sys_version": "3.14.11 free-threading build (main, Dec 11 2026, 14:40:22) [Clang 23.1.3 ]",
+    "executable": "/home/user/py315-freethreading-bench/.venvs/3.14t/bin/python",
+    "base_prefix": "/root/.local/share/uv/python/cpython-3.14.11+freethreaded-linux-x86_64-gnu",
+    "sysconfig": {
+     "Py_GIL_DISABLED": 1,
+     "Py_DEBUG": 0,
+     "Py_ENABLE_SHARED": 1,
+     "CONFIG_ARGS": "'--build=x86_64-unknown-linux-gnu' '--host=x86_64-unknown-linux-gnu' '--prefix=/install' '--with-openssl=/tools/deps' '--with-system-expat' '--without-ensurepip' '--with-readline=editline' '--with-tail-call-interp' '--with-system-libmpdec' 'MODULE_BUILDTYPE=shared' '--enable-loadable-sqlite-extensions' '--enable-static-libpython-for-interpreter' '--enable-shared' '--with-mimalloc' '--disable-gil' '--enable-optimizations' '--enable-bolt' '--with-lto=full' '--with-build-python=/tools/host/bin/python3.14' 'ac_cv_func_explicit_bzero=no' '--with-dbmliborder=bdb' 'build_alias=x86_64-unknown-linux-gnu' 'host_alias=x86_64-unknown-linux-gnu' 'PKG_CONFIG=pkg-config --static' 'PKG_CONFIG_PATH=/tools/deps/share/pkgconfig:/tools/deps/lib/pkgconfig' 'PKG_CONFIG_LIBDIR=/tools/deps/share/pkgconfig:/tools/deps/lib/pkgconfig' 'CC=clang' 'CFLAGS= -O3 -fstack-protector -fstack-clash-protection -U_FORTIFY_SOURCE -D_FORTIFY_SOURCE=2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fPIC ' 'LDFLAGS= -Wl,-z,noexecstack -Wl,-z,relro -Wl,-z,now -Wl,--build-id=sha1 -Wl,--exclude-libs,ALL' 'CPPFLAGS= -O3 -fstack-protector -fstack-clash-protection -U_FORTIFY_SOURCE -D_FORTIFY_SOURCE=2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fPIC ' 'PROFILE_TASK=-m test --pgo -j 4 --ignore test.test_bytes.BytesTest.test_from_format' 'BOLT_COMMON_FLAGS=-update-debug-sections -skip-funcs=_Py_trampoline_func_.*,RC4_options/1,sha256_update/.*,sha512_update/.*,PyBlake2_blake2b_compress/.*,PyBlake2_blake2s_compress/.*,update_block.*' 'BOLT_APPLY_FLAGS=-update-debug-sections -skip-funcs=_Py_trampoline_func_.*,RC4_options/1,sha256_update/.*,sha512_update/.*,PyBlake2_blake2b_compress/.*,PyBlake2_blake2s_compress/.*,update_block.* -reorder-blocks=ext-tsp -reorder-functions=cdsort -split-functions -split-strategy=cdsplit -icf=safe -inline-all -split-eh -reorder-functions-use-hot-size -peepholes=none -jump-tables=aggressive -inline-ap -indirect-call-promotion=all -dyno-stats -frame-opt=hot'",
+     "CC": "cc -pthread",
+     "CFLAGS": "-fno-strict-overflow -Wsign-compare -Wunreachable-code -DNDEBUG -g -O3 -Wall -O3 -fstack-protector -fstack-clash-protection -U_FORTIFY_SOURCE -D_FORTIFY_SOURCE=2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fPIC",
+     "OPT": "-DNDEBUG -g -O3 -Wall",
+     "PY_CFLAGS_NODIST": "-fno-semantic-interposition -flto=full -g -fno-pie -std=c11 -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -Wstrict-prototypes -Werror=implicit-function-declaration -fvisibility=hidden -fprofile-instr-use=/build/Python-3.14.11/code.profclangd -I./Include/internal -I./Include/internal/mimalloc",
+     "LDFLAGS": "-Wl,-z,noexecstack -Wl,-z,relro -Wl,-z,now -Wl,--build-id=sha1 -Wl,--exclude-libs,ALL",
+     "SOABI": "cpython-314t-x86_64-linux-gnu",
+     "HOST_GNU_TYPE": "x86_64-unknown-linux-gnu",
+     "MULTIARCH": "x86_64-linux-gnu",
+     "WITH_MIMALLOC": 1
+    },
+    "gil_enabled": false,
+    "default_start_method": "forkserver",
+    "cpu_count": 4,
+    "jit_available": false,
+    "jit_enabled": false,
+    "concurrent_interpreters": true,
+    "numpy_version": "2.5.5",
+    "gil_enabled_after_numpy": false,
+    "numpy_blas": {
+     "name": "scipy-openblas",
+     "found": true,
+     "version": "0.3.34.237.2",
+     "detection method": "pkgconfig",
+     "include directory": "/opt/_internal/cpython-3.14.10-nogil/lib/python3.14t/site-packages/scipy_openblas64/include",
+     "lib directory": "/opt/_internal/cpython-3.14.10-nogil/lib/python3.14t/site-packages/scipy_openblas64/lib",
+     "openblas configuration": "OpenBLAS 0.3.34.237.2  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+     "pc file directory": "/project/.openblas"
+    }
+   },
+   "packages": [
+    "iniconfig==2.3.1",
+    "numpy==2.5.5",
+    "packaging==26.4",
+    "pluggy==1.7.0",
+    "pygments==2.21.0",
+    "pytest==9.2.0"
+   ]
+  }
+ }
+}
