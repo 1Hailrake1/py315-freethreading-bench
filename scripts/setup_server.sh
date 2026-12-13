@@ -20,10 +20,24 @@ else
     echo "governor: unavailable in this VM (recorded in environment.json)"
 fi
 
-# uv for the invoking user (root if run as root).
+# uv for the invoking user (root if run as root). Official installer first; if astral.sh is
+# unreachable, the release archive from GitHub, verified against its published sha256.
 target_user=${SUDO_USER:-$USER}
-sudo -u "$target_user" -H bash -o pipefail -c "curl -LsSf https://astral.sh/uv/$UV_VERSION/install.sh | sh"
-uv_bin=$(sudo -u "$target_user" -H bash -c 'echo $HOME')/.local/bin/uv
+target_home=$(getent passwd "$target_user" | cut -d: -f6)
+uv_bin=$target_home/.local/bin/uv
+if ! sudo -u "$target_user" -H bash -o pipefail -c "curl -LsSf https://astral.sh/uv/$UV_VERSION/install.sh | sh"; then
+    echo "astral.sh unreachable, installing uv $UV_VERSION from GitHub releases"
+    asset=uv-x86_64-unknown-linux-gnu.tar.gz
+    base=https://github.com/astral-sh/uv/releases/download/$UV_VERSION
+    tmp=$(mktemp -d)
+    curl -LsSf -o "$tmp/$asset" "$base/$asset"
+    curl -LsSf -o "$tmp/$asset.sha256" "$base/$asset.sha256"
+    (cd "$tmp" && sha256sum -c "$asset.sha256")
+    tar -xzf "$tmp/$asset" -C "$tmp"
+    install -D -m 755 -o "$target_user" "$tmp/uv-x86_64-unknown-linux-gnu/uv" "$uv_bin"
+    install -D -m 755 -o "$target_user" "$tmp/uv-x86_64-unknown-linux-gnu/uvx" "$target_home/.local/bin/uvx"
+    rm -rf "$tmp"
+fi
 if [ ! -x "$uv_bin" ]; then
     echo "uv was not installed to $uv_bin" >&2
     exit 1
