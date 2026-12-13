@@ -1,66 +1,66 @@
-| workload   | model        | interp   |   points |   serial_fraction |   ci_lo |   ci_hi |   max_speedup_limit |
-|:-----------|:-------------|:---------|---------:|------------------:|--------:|--------:|--------------------:|
-| w1_cpu     | threads      | 3.15     |        6 |           1       | 1       | 1       |               1     |
-| w1_cpu     | threads      | 3.15-jit |        6 |           1       | 1       | 1       |               1     |
-| w1_cpu     | threads      | 3.15t    |        6 |           0.02984 | 0.02984 | 0.02984 |              33.51  |
-| w1_cpu     | threads      | 3.14     |        3 |           1       | 1       | 1       |               1     |
-| w1_cpu     | threads      | 3.14t    |        3 |           0.03489 | 0.03489 | 0.03489 |              28.66  |
-| w1_cpu     | processes    | 3.15     |        6 |           0.0396  | 0.0396  | 0.0396  |              25.25  |
-| w1_cpu     | processes    | 3.15-jit |        6 |           0.02754 | 0.02754 | 0.02754 |              36.31  |
-| w1_cpu     | processes    | 3.15t    |        6 |           0.03058 | 0.03058 | 0.03058 |              32.7   |
-| w1_cpu     | processes    | 3.14     |        3 |           0.03894 | 0.03894 | 0.03894 |              25.68  |
-| w1_cpu     | processes    | 3.14t    |        3 |           0.02378 | 0.02378 | 0.02378 |              42.06  |
-| w1_cpu     | interpreters | 3.15     |        6 |           0.04275 | 0.04275 | 0.04275 |              23.39  |
-| w1_cpu     | interpreters | 3.15t    |        6 |           0.04073 | 0.04073 | 0.04073 |              24.55  |
-| w1_cpu     | interpreters | 3.14     |        3 |           0.04403 | 0.04403 | 0.04403 |              22.71  |
-| w1_cpu     | interpreters | 3.14t    |        3 |           0.04462 | 0.04462 | 0.04462 |              22.41  |
-| w2_counter | threads      | 3.15     |        6 |           0.7498  | 0.7498  | 0.7498  |               1.334 |
-| w2_counter | threads      | 3.15-jit |        6 |           1       | 1       | 1       |               1     |
-| w2_counter | threads      | 3.15t    |        6 |           1       | 1       | 1       |               1     |
-| w2_counter | threads      | 3.14     |        3 |           1       | 1       | 1       |               1     |
-| w2_counter | threads      | 3.14t    |        3 |           1       | 1       | 1       |               1     |
-| w2_counter | processes    | 3.15     |        3 |           1       | 1       | 1       |               1     |
-| w2_dict    | threads      | 3.15     |        6 |           1       | 1       | 1       |               1     |
-| w2_dict    | threads      | 3.15-jit |        6 |           0.8635  | 0.8635  | 0.8635  |               1.158 |
-| w2_dict    | threads      | 3.15t    |        6 |           1       | 1       | 1       |               1     |
-| w2_dict    | threads      | 3.14     |        3 |           1       | 1       | 1       |               1     |
-| w2_dict    | threads      | 3.14t    |        3 |           1       | 1       | 1       |               1     |
-| w2_queue   | threads      | 3.15     |        6 |           1       | 1       | 1       |               1     |
-| w2_queue   | threads      | 3.15-jit |        6 |           1       | 1       | 1       |               1     |
-| w2_queue   | threads      | 3.15t    |        6 |           1       | 1       | 1       |               1     |
-| w2_queue   | threads      | 3.14     |        3 |           1       | 1       | 1       |               1     |
-| w2_queue   | threads      | 3.14t    |        3 |           1       | 1       | 1       |               1     |
-| w2_queue   | processes    | 3.15     |        3 |           0.6812  | 0.6812  | 0.6812  |               1.468 |
-| w2_queue   | interpreters | 3.15     |        3 |           1       | 1       | 1       |               1     |
-| w2_queue   | interpreters | 3.15t    |        3 |           0.9144  | 0.9144  | 0.9144  |               1.094 |
-| w3_numpy   | threads      | 3.15     |        6 |           0.1776  | 0.1776  | 0.1776  |               5.63  |
-| w3_numpy   | threads      | 3.15t    |        6 |           0.02323 | 0.02323 | 0.02323 |              43.04  |
-| w3_numpy   | threads      | 3.14     |        3 |           0.1941  | 0.1941  | 0.1941  |               5.153 |
-| w3_numpy   | threads      | 3.14t    |        3 |           0.03441 | 0.03441 | 0.03441 |              29.07  |
-| w4_server  | threads      | 3.15     |        6 |           0.795   | 0.795   | 0.795   |               1.258 |
-| w4_server  | threads      | 3.15-jit |        6 |           0.6401  | 0.6401  | 0.6401  |               1.562 |
-| w4_server  | threads      | 3.15t    |        6 |           0.02134 | 0.02134 | 0.02134 |              46.86  |
-| w4_server  | threads      | 3.14     |        3 |           0.705   | 0.705   | 0.705   |               1.419 |
-| w4_server  | threads      | 3.14t    |        3 |           0.01208 | 0.01208 | 0.01208 |              82.75  |
-| w4_server  | processes    | 3.15     |        6 |           0.0473  | 0.0473  | 0.0473  |              21.14  |
-| w4_server  | processes    | 3.15-jit |        6 |           0.04191 | 0.04191 | 0.04191 |              23.86  |
-| w4_server  | processes    | 3.15t    |        6 |           0.032   | 0.032   | 0.032   |              31.25  |
-| w4_server  | processes    | 3.14     |        3 |           0.0231  | 0.0231  | 0.0231  |              43.29  |
-| w4_server  | processes    | 3.14t    |        3 |           0.02023 | 0.02023 | 0.02023 |              49.42  |
-| w4_server  | interpreters | 3.15     |        6 |           0.04038 | 0.04038 | 0.04038 |              24.76  |
-| w4_server  | interpreters | 3.15t    |        6 |           0.02924 | 0.02924 | 0.02924 |              34.2   |
-| w4_server  | interpreters | 3.14     |        3 |           0.02646 | 0.02646 | 0.02646 |              37.8   |
-| w4_server  | interpreters | 3.14t    |        3 |           0.02054 | 0.02054 | 0.02054 |              48.68  |
-| w5_alloc   | threads      | 3.15     |        6 |           1       | 1       | 1       |               1     |
-| w5_alloc   | threads      | 3.15-jit |        6 |           1       | 1       | 1       |               1     |
-| w5_alloc   | threads      | 3.15t    |        6 |           0.5117  | 0.5117  | 0.5117  |               1.954 |
-| w5_alloc   | threads      | 3.14     |        3 |           1       | 1       | 1       |               1     |
-| w5_alloc   | threads      | 3.14t    |        3 |           0.4116  | 0.4116  | 0.4116  |               2.43  |
-| w5_alloc   | processes    | 3.15     |        6 |           0.06327 | 0.06327 | 0.06327 |              15.81  |
-| w5_alloc   | processes    | 3.15t    |        6 |           0.05812 | 0.05812 | 0.05812 |              17.2   |
-| w5_alloc   | processes    | 3.14     |        3 |           0.03782 | 0.03782 | 0.03782 |              26.44  |
-| w5_alloc   | processes    | 3.14t    |        3 |           0.05111 | 0.05111 | 0.05111 |              19.56  |
-| w5_alloc   | interpreters | 3.15     |        6 |           0.06348 | 0.06348 | 0.06348 |              15.75  |
-| w5_alloc   | interpreters | 3.15t    |        6 |           0.5568  | 0.5568  | 0.5568  |               1.796 |
-| w5_alloc   | interpreters | 3.14     |        3 |           0.06223 | 0.06223 | 0.06223 |              16.07  |
-| w5_alloc   | interpreters | 3.14t    |        3 |           0.2097  | 0.2097  | 0.2097  |               4.768 |
+| workload   | model        | interp   |   points |   max_speedup | model_applicable   |   serial_fraction |   ci_lo |   ci_hi |   max_speedup_limit |
+|:-----------|:-------------|:---------|---------:|--------------:|:-------------------|------------------:|--------:|--------:|--------------------:|
+| w1_cpu     | threads      | 3.15     |        6 |         1.01  | False              |           1       | 1       | 1       |               1     |
+| w1_cpu     | threads      | 3.15-jit |        6 |         1     | False              |           1       | 1       | 1       |               1     |
+| w1_cpu     | threads      | 3.15t    |        6 |        11.43  | True               |           0.02984 | 0.02984 | 0.02984 |              33.51  |
+| w1_cpu     | threads      | 3.14     |        3 |         1     | False              |           1       | 1       | 1       |               1     |
+| w1_cpu     | threads      | 3.14t    |        3 |        10.54  | True               |           0.03489 | 0.03489 | 0.03489 |              28.66  |
+| w1_cpu     | processes    | 3.15     |        6 |        10.02  | True               |           0.0396  | 0.0396  | 0.0396  |              25.25  |
+| w1_cpu     | processes    | 3.15-jit |        6 |        10.83  | True               |           0.02754 | 0.02754 | 0.02754 |              36.31  |
+| w1_cpu     | processes    | 3.15t    |        6 |        10.8   | True               |           0.03058 | 0.03058 | 0.03058 |              32.7   |
+| w1_cpu     | processes    | 3.14     |        3 |        10.11  | True               |           0.03894 | 0.03894 | 0.03894 |              25.68  |
+| w1_cpu     | processes    | 3.14t    |        3 |        11.83  | True               |           0.02378 | 0.02378 | 0.02378 |              42.06  |
+| w1_cpu     | interpreters | 3.15     |        6 |         9.424 | True               |           0.04275 | 0.04275 | 0.04275 |              23.39  |
+| w1_cpu     | interpreters | 3.15t    |        6 |        10.27  | True               |           0.04073 | 0.04073 | 0.04073 |              24.55  |
+| w1_cpu     | interpreters | 3.14     |        3 |         9.622 | True               |           0.04403 | 0.04403 | 0.04403 |              22.71  |
+| w1_cpu     | interpreters | 3.14t    |        3 |         9.625 | True               |           0.04462 | 0.04462 | 0.04462 |              22.41  |
+| w2_counter | threads      | 3.15     |        6 |         1.485 | False              |           0.7498  | 0.7498  | 0.7498  |               1.334 |
+| w2_counter | threads      | 3.15-jit |        6 |         1     | False              |           1       | 1       | 1       |               1     |
+| w2_counter | threads      | 3.15t    |        6 |         1     | False              |           1       | 1       | 1       |               1     |
+| w2_counter | threads      | 3.14     |        3 |         1     | False              |           1       | 1       | 1       |               1     |
+| w2_counter | threads      | 3.14t    |        3 |         1     | False              |           1       | 1       | 1       |               1     |
+| w2_counter | processes    | 3.15     |        3 |         1     | False              |           1       | 1       | 1       |               1     |
+| w2_dict    | threads      | 3.15     |        6 |         1     | False              |           1       | 1       | 1       |               1     |
+| w2_dict    | threads      | 3.15-jit |        6 |         1.171 | False              |           0.8635  | 0.8635  | 0.8635  |               1.158 |
+| w2_dict    | threads      | 3.15t    |        6 |         1.166 | False              |           1       | 1       | 1       |               1     |
+| w2_dict    | threads      | 3.14     |        3 |         1.007 | False              |           1       | 1       | 1       |               1     |
+| w2_dict    | threads      | 3.14t    |        3 |         1.077 | False              |           1       | 1       | 1       |               1     |
+| w2_queue   | threads      | 3.15     |        6 |         1.088 | False              |           1       | 1       | 1       |               1     |
+| w2_queue   | threads      | 3.15-jit |        6 |         1     | False              |           1       | 1       | 1       |               1     |
+| w2_queue   | threads      | 3.15t    |        6 |         1.164 | False              |           1       | 1       | 1       |               1     |
+| w2_queue   | threads      | 3.14     |        3 |         1     | False              |           1       | 1       | 1       |               1     |
+| w2_queue   | threads      | 3.14t    |        3 |         1     | False              |           1       | 1       | 1       |               1     |
+| w2_queue   | processes    | 3.15     |        3 |         1.495 | False              |           0.6812  | 0.6812  | 0.6812  |               1.468 |
+| w2_queue   | interpreters | 3.15     |        3 |         1.134 | False              |           1       | 1       | 1       |               1     |
+| w2_queue   | interpreters | 3.15t    |        3 |         1.134 | False              |           0.9144  | 0.9144  | 0.9144  |               1.094 |
+| w3_numpy   | threads      | 3.15     |        6 |         4.93  | True               |           0.1776  | 0.1776  | 0.1776  |               5.63  |
+| w3_numpy   | threads      | 3.15t    |        6 |        11.97  | True               |           0.02323 | 0.02323 | 0.02323 |              43.04  |
+| w3_numpy   | threads      | 3.14     |        3 |         3.813 | True               |           0.1941  | 0.1941  | 0.1941  |               5.153 |
+| w3_numpy   | threads      | 3.14t    |        3 |        10.6   | True               |           0.03441 | 0.03441 | 0.03441 |              29.07  |
+| w4_server  | threads      | 3.15     |        6 |         1.271 | False              |           0.795   | 0.795   | 0.795   |               1.258 |
+| w4_server  | threads      | 3.15-jit |        6 |         1.667 | True               |           0.6401  | 0.6401  | 0.6401  |               1.562 |
+| w4_server  | threads      | 3.15t    |        6 |        12.29  | True               |           0.02134 | 0.02134 | 0.02134 |              46.86  |
+| w4_server  | threads      | 3.14     |        3 |         1.385 | False              |           0.705   | 0.705   | 0.705   |               1.419 |
+| w4_server  | threads      | 3.14t    |        3 |        13.53  | True               |           0.01208 | 0.01208 | 0.01208 |              82.75  |
+| w4_server  | processes    | 3.15     |        6 |         9.029 | True               |           0.0473  | 0.0473  | 0.0473  |              21.14  |
+| w4_server  | processes    | 3.15-jit |        6 |         9.364 | True               |           0.04191 | 0.04191 | 0.04191 |              23.86  |
+| w4_server  | processes    | 3.15t    |        6 |        11.05  | True               |           0.032   | 0.032   | 0.032   |              31.25  |
+| w4_server  | processes    | 3.14     |        3 |        11.86  | True               |           0.0231  | 0.0231  | 0.0231  |              43.29  |
+| w4_server  | processes    | 3.14t    |        3 |        12.29  | True               |           0.02023 | 0.02023 | 0.02023 |              49.42  |
+| w4_server  | interpreters | 3.15     |        6 |        10.01  | True               |           0.04038 | 0.04038 | 0.04038 |              24.76  |
+| w4_server  | interpreters | 3.15t    |        6 |        11.06  | True               |           0.02924 | 0.02924 | 0.02924 |              34.2   |
+| w4_server  | interpreters | 3.14     |        3 |        11.46  | True               |           0.02646 | 0.02646 | 0.02646 |              37.8   |
+| w4_server  | interpreters | 3.14t    |        3 |        12.2   | True               |           0.02054 | 0.02054 | 0.02054 |              48.68  |
+| w5_alloc   | threads      | 3.15     |        6 |         1     | False              |           1       | 1       | 1       |               1     |
+| w5_alloc   | threads      | 3.15-jit |        6 |         1     | False              |           1       | 1       | 1       |               1     |
+| w5_alloc   | threads      | 3.15t    |        6 |         2.218 | True               |           0.5117  | 0.5117  | 0.5117  |               1.954 |
+| w5_alloc   | threads      | 3.14     |        3 |         1     | False              |           1       | 1       | 1       |               1     |
+| w5_alloc   | threads      | 3.14t    |        3 |         2.23  | True               |           0.4116  | 0.4116  | 0.4116  |               2.43  |
+| w5_alloc   | processes    | 3.15     |        6 |         8.227 | True               |           0.06327 | 0.06327 | 0.06327 |              15.81  |
+| w5_alloc   | processes    | 3.15t    |        6 |         8.609 | True               |           0.05812 | 0.05812 | 0.05812 |              17.2   |
+| w5_alloc   | processes    | 3.14     |        3 |        10.28  | True               |           0.03782 | 0.03782 | 0.03782 |              26.44  |
+| w5_alloc   | processes    | 3.14t    |        3 |         9.136 | True               |           0.05111 | 0.05111 | 0.05111 |              19.56  |
+| w5_alloc   | interpreters | 3.15     |        6 |         8.511 | True               |           0.06348 | 0.06348 | 0.06348 |              15.75  |
+| w5_alloc   | interpreters | 3.15t    |        6 |         2.042 | True               |           0.5568  | 0.5568  | 0.5568  |               1.796 |
+| w5_alloc   | interpreters | 3.14     |        3 |         8.346 | True               |           0.06223 | 0.06223 | 0.06223 |              16.07  |
+| w5_alloc   | interpreters | 3.14t    |        3 |         3.91  | True               |           0.2097  | 0.2097  | 0.2097  |               4.768 |

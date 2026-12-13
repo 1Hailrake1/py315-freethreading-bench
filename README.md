@@ -52,12 +52,13 @@ git clone https://github.com/1Hailrake1/py315-freethreading-bench.git && cd py31
 | `scripts/` | подготовка сервера и окружений, запуск, финализация контрольных сумм |
 | `tests/` | тесты корректности нагрузок для всех моделей параллелизма |
 | `results/<run_id>/` | сырые данные: `records.jsonl`, `plan.json`, `calibration.json`, `environment.json`, `server.json`, `run.log`, `SHA256SUMS` |
-| `figures/` | графики (PNG 300 dpi и SVG) |
+| `tables/<run_id>/` | таблицы результатов (CSV и Markdown), `summary.json` |
+| `figures/<run_id>/` | графики (PNG 300 dpi и SVG) |
 
 Сырые данные получены только из реальных прогонов и не редактируются. Целостность проверяется
 командой `sha256sum -c SHA256SUMS` в папке прогона.
 
 ## Лицензия
 
-Код распространяется по лицензии MIT ([LICENSE](LICENSE)), данные в `results/` и `figures/` по лицензии
+Код распространяется по лицензии MIT ([LICENSE](LICENSE)), данные в `results/`, `tables/` и `figures/` по лицензии
 CC BY 4.0 ([DATA_LICENSE](DATA_LICENSE)).

@@ -124,8 +124,10 @@ def scaling(bench, rng):
             for _ in range(1000):
                 res = {n: rng.choice(v, len(v)) for n, v in by_n.items()}
                 boots.append(amdahl_fit(ns, [np.median(res[1]) / np.median(res[n]) for n in ns]))
+            max_s = max(np.median(t1) / np.median(by_n[n]) for n in ns)
+            # Amdahl describes speedup limited by a serial part; it says nothing about slowdowns.
             fits.append({"workload": wl, "model": model, "interp": interp, "points": len(ns),
-                         "serial_fraction": f, "ci_lo": np.percentile(boots, 2.5),
+                         "max_speedup": max_s, "model_applicable": bool(max_s >= 1.5), "serial_fraction": f, "ci_lo": np.percentile(boots, 2.5),
                          "ci_hi": np.percentile(boots, 97.5), "max_speedup_limit": 1 / f if f > 0 else np.inf})
     return pd.DataFrame(rows), pd.DataFrame(fits)
 
