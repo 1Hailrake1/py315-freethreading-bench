@@ -78,7 +78,7 @@ def line(ax, g, x, y, lo, hi, interp):
 
 
 def legend_below(fig, axes):
-    handles, labels = {}, {}
+    handles = {}
     for ax in np.ravel(axes):
         for h, l in zip(*ax.get_legend_handles_labels()):
             handles.setdefault(l, h)
