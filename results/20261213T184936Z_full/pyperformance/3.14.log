@@ -1,0 +1,324 @@
+=== 2026-12-13T20:38:00.856767+00:00 /root/py315-freethreading-bench/.venvs/analysis/bin/pyperformance run --python /root/py315-freethreading-bench/.venvs/3.14/bin/python -b chaos,deltablue,float,json_loads,nbody,regex_compile,richards,spectral_norm --affinity 0 --inherit-environ PYTHON_JIT,OPENBLAS_NUM_THREADS,OMP_NUM_THREADS -o /root/py315-freethreading-bench/results/20261213T184936Z_full/pyperformance/3.14.json
+Python benchmark suite 1.14.0
+
+
+==================================================
+( 1/8) creating venv for benchmark (chaos)
+
+(trying common venv first)
+Installing requirements into the virtual environment /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -m pip install pyperf==2.10.0
+Requirement already satisfied: pyperf==2.10.0 in ./venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/lib/python3.14/site-packages (2.10.0)
+Requirement already satisfied: psutil>=5.9.0 in ./venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/lib/python3.14/site-packages (from pyperf==2.10.0) (7.2.2)
+Installing requirements into the virtual environment /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -m pip install psutil
+Requirement already satisfied: psutil in ./venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/lib/python3.14/site-packages (7.2.2)
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -m pip freeze
+packaging==26.4
+psutil==7.2.2
+pyperf==2.10.0
+setuptools==84.2.1
+wheel==0.48.0
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -m pip freeze
+packaging==26.4
+psutil==7.2.2
+pyperf==2.10.0
+setuptools==84.2.1
+wheel==0.48.0
+
+==================================================
+( 2/8) creating venv for benchmark (deltablue)
+
+(trying common venv first)
+Installing requirements into the virtual environment /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -m pip install pyperf==2.10.0
+Requirement already satisfied: pyperf==2.10.0 in ./venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/lib/python3.14/site-packages (2.10.0)
+Requirement already satisfied: psutil>=5.9.0 in ./venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/lib/python3.14/site-packages (from pyperf==2.10.0) (7.2.2)
+Installing requirements into the virtual environment /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -m pip install psutil
+Requirement already satisfied: psutil in ./venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/lib/python3.14/site-packages (7.2.2)
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -m pip freeze
+packaging==26.4
+psutil==7.2.2
+pyperf==2.10.0
+setuptools==84.2.1
+wheel==0.48.0
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -m pip freeze
+packaging==26.4
+psutil==7.2.2
+pyperf==2.10.0
+setuptools==84.2.1
+wheel==0.48.0
+
+==================================================
+( 3/8) creating venv for benchmark (float)
+
+(trying common venv first)
+Installing requirements into the virtual environment /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -m pip install pyperf==2.10.0
+Requirement already satisfied: pyperf==2.10.0 in ./venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/lib/python3.14/site-packages (2.10.0)
+Requirement already satisfied: psutil>=5.9.0 in ./venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/lib/python3.14/site-packages (from pyperf==2.10.0) (7.2.2)
+Installing requirements into the virtual environment /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -m pip install psutil
+Requirement already satisfied: psutil in ./venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/lib/python3.14/site-packages (7.2.2)
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -m pip freeze
+packaging==26.4
+psutil==7.2.2
+pyperf==2.10.0
+setuptools==84.2.1
+wheel==0.48.0
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -m pip freeze
+packaging==26.4
+psutil==7.2.2
+pyperf==2.10.0
+setuptools==84.2.1
+wheel==0.48.0
+
+==================================================
+( 4/8) creating venv for benchmark (json_loads)
+
+(trying common venv first)
+Installing requirements into the virtual environment /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -m pip install pyperf==2.10.0
+Requirement already satisfied: pyperf==2.10.0 in ./venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/lib/python3.14/site-packages (2.10.0)
+Requirement already satisfied: psutil>=5.9.0 in ./venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/lib/python3.14/site-packages (from pyperf==2.10.0) (7.2.2)
+Installing requirements into the virtual environment /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -m pip install psutil
+Requirement already satisfied: psutil in ./venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/lib/python3.14/site-packages (7.2.2)
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -m pip freeze
+packaging==26.4
+psutil==7.2.2
+pyperf==2.10.0
+setuptools==84.2.1
+wheel==0.48.0
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -m pip freeze
+packaging==26.4
+psutil==7.2.2
+pyperf==2.10.0
+setuptools==84.2.1
+wheel==0.48.0
+
+==================================================
+( 5/8) creating venv for benchmark (nbody)
+
+(trying common venv first)
+Installing requirements into the virtual environment /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -m pip install pyperf==2.10.0
+Requirement already satisfied: pyperf==2.10.0 in ./venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/lib/python3.14/site-packages (2.10.0)
+Requirement already satisfied: psutil>=5.9.0 in ./venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/lib/python3.14/site-packages (from pyperf==2.10.0) (7.2.2)
+Installing requirements into the virtual environment /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -m pip install psutil
+Requirement already satisfied: psutil in ./venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/lib/python3.14/site-packages (7.2.2)
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -m pip freeze
+packaging==26.4
+psutil==7.2.2
+pyperf==2.10.0
+setuptools==84.2.1
+wheel==0.48.0
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -m pip freeze
+packaging==26.4
+psutil==7.2.2
+pyperf==2.10.0
+setuptools==84.2.1
+wheel==0.48.0
+
+==================================================
+( 6/8) creating venv for benchmark (regex_compile)
+
+(trying common venv first)
+Installing requirements into the virtual environment /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -m pip install pyperf==2.10.0
+Requirement already satisfied: pyperf==2.10.0 in ./venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/lib/python3.14/site-packages (2.10.0)
+Requirement already satisfied: psutil>=5.9.0 in ./venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/lib/python3.14/site-packages (from pyperf==2.10.0) (7.2.2)
+Installing requirements into the virtual environment /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -m pip install psutil
+Requirement already satisfied: psutil in ./venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/lib/python3.14/site-packages (7.2.2)
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -m pip freeze
+packaging==26.4
+psutil==7.2.2
+pyperf==2.10.0
+setuptools==84.2.1
+wheel==0.48.0
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -m pip freeze
+packaging==26.4
+psutil==7.2.2
+pyperf==2.10.0
+setuptools==84.2.1
+wheel==0.48.0
+
+==================================================
+( 7/8) creating venv for benchmark (richards)
+
+(trying common venv first)
+Installing requirements into the virtual environment /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -m pip install pyperf==2.10.0
+Requirement already satisfied: pyperf==2.10.0 in ./venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/lib/python3.14/site-packages (2.10.0)
+Requirement already satisfied: psutil>=5.9.0 in ./venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/lib/python3.14/site-packages (from pyperf==2.10.0) (7.2.2)
+Installing requirements into the virtual environment /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -m pip install psutil
+Requirement already satisfied: psutil in ./venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/lib/python3.14/site-packages (7.2.2)
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -m pip freeze
+packaging==26.4
+psutil==7.2.2
+pyperf==2.10.0
+setuptools==84.2.1
+wheel==0.48.0
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -m pip freeze
+packaging==26.4
+psutil==7.2.2
+pyperf==2.10.0
+setuptools==84.2.1
+wheel==0.48.0
+
+==================================================
+( 8/8) creating venv for benchmark (spectral_norm)
+
+(trying common venv first)
+Installing requirements into the virtual environment /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -m pip install pyperf==2.10.0
+Requirement already satisfied: pyperf==2.10.0 in ./venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/lib/python3.14/site-packages (2.10.0)
+Requirement already satisfied: psutil>=5.9.0 in ./venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/lib/python3.14/site-packages (from pyperf==2.10.0) (7.2.2)
+Installing requirements into the virtual environment /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -m pip install psutil
+Requirement already satisfied: psutil in ./venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/lib/python3.14/site-packages (7.2.2)
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -m pip freeze
+packaging==26.4
+psutil==7.2.2
+pyperf==2.10.0
+setuptools==84.2.1
+wheel==0.48.0
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -m pip freeze
+packaging==26.4
+psutil==7.2.2
+pyperf==2.10.0
+setuptools==84.2.1
+wheel==0.48.0
+
+[1/8] chaos...
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -u /root/py315-freethreading-bench/.venvs/analysis/lib/python3.15/site-packages/pyperformance/data-files/benchmarks/bm_chaos/run_benchmark.py --affinity=0 --inherit-environ OMP_NUM_THREADS,OPENBLAS_NUM_THREADS,PYTHON_JIT,PYPERFORMANCE_RUNID --output /tmp/tmpmiqwhun2
+.....................
+WARNING: the benchmark result may be unstable
+* the standard deviation (6.38 ms) is 10% of the mean (61.2 ms)
+
+Try to rerun the benchmark with more runs, values and/or loops.
+Run 'python -m pyperf system tune' command to reduce the system jitter.
+Use pyperf stats, pyperf dump and pyperf hist to analyze results.
+Use --quiet option to hide these warnings.
+
+chaos: Mean +- std dev: 61.2 ms +- 6.4 ms
+[2/8] deltablue...
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -u /root/py315-freethreading-bench/.venvs/analysis/lib/python3.15/site-packages/pyperformance/data-files/benchmarks/bm_deltablue/run_benchmark.py --affinity=0 --inherit-environ OMP_NUM_THREADS,OPENBLAS_NUM_THREADS,PYTHON_JIT,PYPERFORMANCE_RUNID --output /tmp/tmpc1p1z1wh
+.....................
+WARNING: the benchmark result may be unstable
+* Not enough samples to get a stable result (95% certainly of less than 1% variation)
+
+Try to rerun the benchmark with more runs, values and/or loops.
+Run 'python -m pyperf system tune' command to reduce the system jitter.
+Use pyperf stats, pyperf dump and pyperf hist to analyze results.
+Use --quiet option to hide these warnings.
+
+deltablue: Mean +- std dev: 3.19 ms +- 0.17 ms
+[3/8] float...
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -u /root/py315-freethreading-bench/.venvs/analysis/lib/python3.15/site-packages/pyperformance/data-files/benchmarks/bm_float/run_benchmark.py --affinity=0 --inherit-environ OMP_NUM_THREADS,OPENBLAS_NUM_THREADS,PYTHON_JIT,PYPERFORMANCE_RUNID --output /tmp/tmpc8segloe
+.....................
+WARNING: the benchmark result may be unstable
+* Not enough samples to get a stable result (95% certainly of less than 1% variation)
+
+Try to rerun the benchmark with more runs, values and/or loops.
+Run 'python -m pyperf system tune' command to reduce the system jitter.
+Use pyperf stats, pyperf dump and pyperf hist to analyze results.
+Use --quiet option to hide these warnings.
+
+float: Mean +- std dev: 81.3 ms +- 6.0 ms
+[4/8] json_loads...
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -u /root/py315-freethreading-bench/.venvs/analysis/lib/python3.15/site-packages/pyperformance/data-files/benchmarks/bm_json_loads/run_benchmark.py --affinity=0 --inherit-environ OMP_NUM_THREADS,OPENBLAS_NUM_THREADS,PYTHON_JIT,PYPERFORMANCE_RUNID --output /tmp/tmpv59f10up
+.....................
+WARNING: the benchmark result may be unstable
+* Not enough samples to get a stable result (95% certainly of less than 1% variation)
+
+Try to rerun the benchmark with more runs, values and/or loops.
+Run 'python -m pyperf system tune' command to reduce the system jitter.
+Use pyperf stats, pyperf dump and pyperf hist to analyze results.
+Use --quiet option to hide these warnings.
+
+json_loads: Mean +- std dev: 27.0 us +- 2.7 us
+[5/8] nbody...
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -u /root/py315-freethreading-bench/.venvs/analysis/lib/python3.15/site-packages/pyperformance/data-files/benchmarks/bm_nbody/run_benchmark.py --affinity=0 --inherit-environ OMP_NUM_THREADS,OPENBLAS_NUM_THREADS,PYTHON_JIT,PYPERFORMANCE_RUNID --output /tmp/tmpv0_39iwy
+.....................
+WARNING: the benchmark result may be unstable
+* Not enough samples to get a stable result (95% certainly of less than 1% variation)
+
+Try to rerun the benchmark with more runs, values and/or loops.
+Run 'python -m pyperf system tune' command to reduce the system jitter.
+Use pyperf stats, pyperf dump and pyperf hist to analyze results.
+Use --quiet option to hide these warnings.
+
+nbody: Mean +- std dev: 99.5 ms +- 9.5 ms
+[6/8] regex_compile...
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -u /root/py315-freethreading-bench/.venvs/analysis/lib/python3.15/site-packages/pyperformance/data-files/benchmarks/bm_regex_compile/run_benchmark.py --affinity=0 --inherit-environ OMP_NUM_THREADS,OPENBLAS_NUM_THREADS,PYTHON_JIT,PYPERFORMANCE_RUNID --output /tmp/tmp4dmguq8c
+.....................
+WARNING: the benchmark result may be unstable
+* the standard deviation (14.8 ms) is 11% of the mean (133 ms)
+
+Try to rerun the benchmark with more runs, values and/or loops.
+Run 'python -m pyperf system tune' command to reduce the system jitter.
+Use pyperf stats, pyperf dump and pyperf hist to analyze results.
+Use --quiet option to hide these warnings.
+
+regex_compile: Mean +- std dev: 133 ms +- 15 ms
+[7/8] richards...
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -u /root/py315-freethreading-bench/.venvs/analysis/lib/python3.15/site-packages/pyperformance/data-files/benchmarks/bm_richards/run_benchmark.py --affinity=0 --inherit-environ OMP_NUM_THREADS,OPENBLAS_NUM_THREADS,PYTHON_JIT,PYPERFORMANCE_RUNID --output /tmp/tmpas_0dqqz
+.....................
+WARNING: the benchmark result may be unstable
+* Not enough samples to get a stable result (95% certainly of less than 1% variation)
+
+Try to rerun the benchmark with more runs, values and/or loops.
+Run 'python -m pyperf system tune' command to reduce the system jitter.
+Use pyperf stats, pyperf dump and pyperf hist to analyze results.
+Use --quiet option to hide these warnings.
+
+richards: Mean +- std dev: 42.1 ms +- 3.3 ms
+[8/8] spectral_norm...
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.14-c3959f5de933-compat-31b33d68c68a/bin/python -u /root/py315-freethreading-bench/.venvs/analysis/lib/python3.15/site-packages/pyperformance/data-files/benchmarks/bm_spectral_norm/run_benchmark.py --affinity=0 --inherit-environ OMP_NUM_THREADS,OPENBLAS_NUM_THREADS,PYTHON_JIT,PYPERFORMANCE_RUNID --output /tmp/tmpvl13mi0a
+.....................
+WARNING: the benchmark result may be unstable
+* the standard deviation (11.2 ms) is 10% of the mean (108 ms)
+
+Try to rerun the benchmark with more runs, values and/or loops.
+Run 'python -m pyperf system tune' command to reduce the system jitter.
+Use pyperf stats, pyperf dump and pyperf hist to analyze results.
+Use --quiet option to hide these warnings.
+
+spectral_norm: Mean +- std dev: 108 ms +- 11 ms
+
+Performance version: 1.14.0
+Python version: 3.14.11 (64-bit)
+Report on Linux-7.0.0-15-generic-x86_64-with-glibc2.43
+Number of logical CPUs: 16
+Start date: 2026-12-13 20:38:11.609668
+End date: 2026-12-13 20:40:12.856972
+
+### chaos ###
+Mean +- std dev: 61.2 ms +- 6.4 ms
+
+### deltablue ###
+Mean +- std dev: 3.19 ms +- 0.17 ms
+
+### float ###
+Mean +- std dev: 81.3 ms +- 6.0 ms
+
+### json_loads ###
+Mean +- std dev: 27.0 us +- 2.7 us
+
+### nbody ###
+Mean +- std dev: 99.5 ms +- 9.5 ms
+
+### regex_compile ###
+Mean +- std dev: 133 ms +- 15 ms
+
+### richards ###
+Mean +- std dev: 42.1 ms +- 3.3 ms
+
+### spectral_norm ###
+Mean +- std dev: 108 ms +- 11 ms
+

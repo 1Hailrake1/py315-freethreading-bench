@@ -1,0 +1,198 @@
+{
+ "target_s": 3.0,
+ "interp": "3.15",
+ "model": "threads",
+ "workers": 1,
+ "cpu": 0,
+ "workloads": {
+  "w1_cpu": {
+   "target_s": 3.0,
+   "size": 1270,
+   "t1_s": 2.804872714999874,
+   "checksum": 28392312,
+   "attempts": [
+    {
+     "size": 40,
+     "wall_s": 0.09448817599991344,
+     "checksum": 909107,
+     "status": "ok",
+     "error": null
+    },
+    {
+     "size": 1270,
+     "wall_s": 2.804872714999874,
+     "checksum": 28392312,
+     "status": "ok",
+     "error": null
+    }
+   ]
+  },
+  "w2_counter": {
+   "target_s": 1.0,
+   "size": 1444829,
+   "t1_s": 1.0495477720000963,
+   "checksum": 1444829,
+   "attempts": [
+    {
+     "size": 20000,
+     "wall_s": 0.019770270999970307,
+     "checksum": 20000,
+     "status": "ok",
+     "error": null
+    },
+    {
+     "size": 1000000,
+     "wall_s": 0.6921233639998263,
+     "checksum": 1000000,
+     "status": "ok",
+     "error": null
+    },
+    {
+     "size": 1444829,
+     "wall_s": 1.0495477720000963,
+     "checksum": 1444829,
+     "status": "ok",
+     "error": null
+    }
+   ]
+  },
+  "w2_dict": {
+   "target_s": 1.0,
+   "size": 1205071,
+   "t1_s": 0.8842645949998769,
+   "checksum": 1452194909970,
+   "attempts": [
+    {
+     "size": 20000,
+     "wall_s": 0.01549986899999567,
+     "checksum": 399980000,
+     "status": "ok",
+     "error": null
+    },
+    {
+     "size": 1000000,
+     "wall_s": 0.8298262200000863,
+     "checksum": 999999000000,
+     "status": "ok",
+     "error": null
+    },
+    {
+     "size": 1205071,
+     "wall_s": 0.8842645949998769,
+     "checksum": 1452194909970,
+     "status": "ok",
+     "error": null
+    }
+   ]
+  },
+  "w2_queue": {
+   "target_s": 1.0,
+   "size": 300307,
+   "t1_s": 0.89916175999997,
+   "checksum": 150154928347,
+   "attempts": [
+    {
+     "size": 5000,
+     "wall_s": 0.014711259000023347,
+     "checksum": 2496554666,
+     "status": "ok",
+     "error": null
+    },
+    {
+     "size": 250000,
+     "wall_s": 0.8324788190000163,
+     "checksum": 125001566560,
+     "status": "ok",
+     "error": null
+    },
+    {
+     "size": 300307,
+     "wall_s": 0.89916175999997,
+     "checksum": 150154928347,
+     "status": "ok",
+     "error": null
+    }
+   ]
+  },
+  "w3_numpy": {
+   "target_s": 3.0,
+   "size": 4174,
+   "t1_s": 2.9563032879998445,
+   "checksum": -0.0,
+   "attempts": [
+    {
+     "size": 200,
+     "wall_s": 0.20323123100001794,
+     "checksum": -295.706534,
+     "status": "ok",
+     "error": null
+    },
+    {
+     "size": 2952,
+     "wall_s": 2.121518229000003,
+     "checksum": -0.0,
+     "status": "ok",
+     "error": null
+    },
+    {
+     "size": 4174,
+     "wall_s": 2.9563032879998445,
+     "checksum": -0.0,
+     "status": "ok",
+     "error": null
+    }
+   ]
+  },
+  "w4_server": {
+   "target_s": 3.0,
+   "size": 907,
+   "t1_s": 2.960561611000003,
+   "checksum": 2047804396584,
+   "attempts": [
+    {
+     "size": 100,
+     "wall_s": 0.385731301000078,
+     "checksum": 202059026276,
+     "status": "ok",
+     "error": null
+    },
+    {
+     "size": 777,
+     "wall_s": 2.568842730000142,
+     "checksum": 1743244340986,
+     "status": "ok",
+     "error": null
+    },
+    {
+     "size": 907,
+     "wall_s": 2.960561611000003,
+     "checksum": 2047804396584,
+     "status": "ok",
+     "error": null
+    }
+   ]
+  },
+  "w5_alloc": {
+   "target_s": 3.0,
+   "size": 2500000,
+   "t1_s": 2.6563687739999295,
+   "checksum": 32553332768,
+   "attempts": [
+    {
+     "size": 50000,
+     "wall_s": 0.03083334100006141,
+     "checksum": 13045744,
+     "status": "ok",
+     "error": null
+    },
+    {
+     "size": 2500000,
+     "wall_s": 2.6563687739999295,
+     "checksum": 32553332768,
+     "status": "ok",
+     "error": null
+    }
+   ]
+  }
+ }
+}

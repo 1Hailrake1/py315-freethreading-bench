@@ -1,0 +1,14 @@
+{
+ "provider": "",
+ "plan": "",
+ "region": "",
+ "cpu": "AMD EPYC-Milan Processor (KVM guest)",
+ "vcpu": 16,
+ "dedicated_vcpu": null,
+ "ram_gb": 16,
+ "disk": "30 GB virtual disk (QEMU HARDDISK, /dev/sda)",
+ "os": "Ubuntu 26.04 LTS, kernel 7.0.0-15-generic",
+ "price_per_hour": "",
+ "currency": "",
+ "notes": "Filled from inside the VM (lscpu, free, lsblk, os-release). Hypervisor exposes 16 sockets x 1 core x 1 thread, host SMT topology unknown. MemTotal 15.6 GiB. CPU frequency not exposed to the guest (BogoMIPS 5599.99, i.e. 2.8 GHz TSC). ROTA=1 is the QEMU default and does not describe the physical storage."
+}
