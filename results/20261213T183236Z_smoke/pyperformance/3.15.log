@@ -1,0 +1,83 @@
+Python benchmark suite 1.14.0
+
+Creating the virtual environment /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-134d81bc2363-compat-31b33d68c68a
+# /root/py315-freethreading-bench/.venvs/3.15/bin/python -m venv --without-pip /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-134d81bc2363-compat-31b33d68c68a
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-134d81bc2363-compat-31b33d68c68a/bin/python -m ensurepip -v -U
+Using pip 26.3.1 from /tmp/tmpyjrcitwm/pip-26.3.1-py3-none-any.whl/pip (python 3.15)
+Looking in links: /tmp/tmpyjrcitwm
+Processing /tmp/tmpyjrcitwm/pip-26.3.1-py3-none-any.whl
+Installing collected packages: pip
+  changing mode of /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-134d81bc2363-compat-31b33d68c68a/bin/pip3 to 755
+  changing mode of /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-134d81bc2363-compat-31b33d68c68a/bin/pip3.15 to 755
+Successfully installed pip-26.3.1
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-134d81bc2363-compat-31b33d68c68a/bin/python -m pip install -U 'setuptools>=18.5' wheel
+Collecting setuptools>=18.5
+  Downloading setuptools-84.2.1-py3-none-any.whl.metadata (6.6 kB)
+Collecting wheel
+  Downloading wheel-0.48.0-py3-none-any.whl.metadata (2.3 kB)
+Collecting packaging>=24.0 (from wheel)
+  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Downloading setuptools-84.2.1-py3-none-any.whl (876 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 876.3/876.3 kB 8.7 MB/s  0:00:00
+Downloading wheel-0.48.0-py3-none-any.whl (33 kB)
+Downloading packaging-26.4-py3-none-any.whl (140 kB)
+Installing collected packages: setuptools, packaging, wheel
+
+Successfully installed packaging-26.4 setuptools-84.2.1 wheel-0.48.0
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-134d81bc2363-compat-31b33d68c68a/bin/python -m pip --version
+pip 26.3.1 from /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-134d81bc2363-compat-31b33d68c68a/lib/python3.15/site-packages/pip (python 3.15)
+
+==================================================
+( 1/1) creating venv for benchmark (nbody)
+
+(trying common venv first)
+Installing requirements into the virtual environment /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-134d81bc2363-compat-31b33d68c68a
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-134d81bc2363-compat-31b33d68c68a/bin/python -m pip install pyperf==2.10.0
+Collecting pyperf==2.10.0
+  Downloading pyperf-2.10.0-py3-none-any.whl.metadata (6.2 kB)
+Collecting psutil>=5.9.0 (from pyperf==2.10.0)
+  Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl.metadata (22 kB)
+Downloading pyperf-2.10.0-py3-none-any.whl (144 kB)
+Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl (155 kB)
+Installing collected packages: psutil, pyperf
+
+Successfully installed psutil-7.2.2 pyperf-2.10.0
+Installing requirements into the virtual environment /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-134d81bc2363-compat-31b33d68c68a
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-134d81bc2363-compat-31b33d68c68a/bin/python -m pip install psutil
+Requirement already satisfied: psutil in ./venv/cpython3.15-134d81bc2363-compat-31b33d68c68a/lib/python3.15/site-packages (7.2.2)
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-134d81bc2363-compat-31b33d68c68a/bin/python -m pip freeze
+packaging==26.4
+psutil==7.2.2
+pyperf==2.10.0
+setuptools==84.2.1
+wheel==0.48.0
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-134d81bc2363-compat-31b33d68c68a/bin/python -m pip freeze
+packaging==26.4
+psutil==7.2.2
+pyperf==2.10.0
+setuptools==84.2.1
+wheel==0.48.0
+
+[1/1] nbody...
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-134d81bc2363-compat-31b33d68c68a/bin/python -u /root/py315-freethreading-bench/.venvs/analysis/lib/python3.15/site-packages/pyperformance/data-files/benchmarks/bm_nbody/run_benchmark.py --fast --affinity=0 --inherit-environ OMP_NUM_THREADS,OPENBLAS_NUM_THREADS,PYTHON_JIT,PYPERFORMANCE_RUNID --output /tmp/tmpisjlw01u
+...........
+WARNING: the benchmark result may be unstable
+* the standard deviation (14.8 ms) is 15% of the mean (100 ms)
+
+Try to rerun the benchmark with more runs, values and/or loops.
+Run 'python -m pyperf system tune' command to reduce the system jitter.
+Use pyperf stats, pyperf dump and pyperf hist to analyze results.
+Use --quiet option to hide these warnings.
+
+nbody: Mean +- std dev: 100 ms +- 15 ms
+
+Performance version: 1.14.0
+Python version: 3.15.3 (64-bit)
+Report on Linux-7.0.0-15-generic-x86_64-with-glibc2.43
+Number of logical CPUs: 16
+Start date: 2026-12-13 18:36:40.081214
+End date: 2026-12-13 18:36:48.289029
+
+### nbody ###
+Mean +- std dev: 100 ms +- 15 ms
+

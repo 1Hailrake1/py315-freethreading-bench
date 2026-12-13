@@ -1,0 +1,167 @@
+Python benchmark suite 1.14.0
+
+Creating the virtual environment /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-89911b68113a-compat-31b33d68c68a
+# /root/py315-freethreading-bench/.venvs/3.15t/bin/python -m venv --without-pip /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-89911b68113a-compat-31b33d68c68a
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-89911b68113a-compat-31b33d68c68a/bin/python -m ensurepip -v -U
+Using pip 26.3.1 from /tmp/tmpg8kbv7xb/pip-26.3.1-py3-none-any.whl/pip (python 3.15)
+Looking in links: /tmp/tmpg8kbv7xb
+Processing /tmp/tmpg8kbv7xb/pip-26.3.1-py3-none-any.whl
+Installing collected packages: pip
+  changing mode of /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-89911b68113a-compat-31b33d68c68a/bin/pip3 to 755
+  changing mode of /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-89911b68113a-compat-31b33d68c68a/bin/pip3.15 to 755
+Successfully installed pip-26.3.1
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-89911b68113a-compat-31b33d68c68a/bin/python -m pip install -U 'setuptools>=18.5' wheel
+Collecting setuptools>=18.5
+  Using cached setuptools-84.2.1-py3-none-any.whl.metadata (6.6 kB)
+Collecting wheel
+  Using cached wheel-0.48.0-py3-none-any.whl.metadata (2.3 kB)
+Collecting packaging>=24.0 (from wheel)
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Using cached setuptools-84.2.1-py3-none-any.whl (876 kB)
+Using cached wheel-0.48.0-py3-none-any.whl (33 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Installing collected packages: setuptools, packaging, wheel
+
+Successfully installed packaging-26.4 setuptools-84.2.1 wheel-0.48.0
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-89911b68113a-compat-31b33d68c68a/bin/python -m pip --version
+pip 26.3.1 from /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-89911b68113a-compat-31b33d68c68a/lib/python3.15t/site-packages/pip (python 3.15)
+
+==================================================
+( 1/1) creating venv for benchmark (nbody)
+
+(trying common venv first)
+Installing requirements into the virtual environment /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-89911b68113a-compat-31b33d68c68a
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-89911b68113a-compat-31b33d68c68a/bin/python -m pip install pyperf==2.10.0
+Collecting pyperf==2.10.0
+  Using cached pyperf-2.10.0-py3-none-any.whl.metadata (6.2 kB)
+Collecting psutil>=5.9.0 (from pyperf==2.10.0)
+  Downloading psutil-7.2.2.tar.gz (493 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Using cached pyperf-2.10.0-py3-none-any.whl (144 kB)
+Building wheels for collected packages: psutil
+  Building wheel for psutil (pyproject.toml): started
+  Building wheel for psutil (pyproject.toml): finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  × Building wheel for psutil (pyproject.toml) did not run successfully.
+  │ exit code: 1
+  ╰─> [20 lines of output]
+      running bdist_wheel
+      running build
+      running build_py
+      creating build/lib.linux-x86_64-cpython-315t/psutil
+      copying psutil/_pswindows.py -> build/lib.linux-x86_64-cpython-315t/psutil
+      copying psutil/_pssunos.py -> build/lib.linux-x86_64-cpython-315t/psutil
+      copying psutil/_psposix.py -> build/lib.linux-x86_64-cpython-315t/psutil
+      copying psutil/_psosx.py -> build/lib.linux-x86_64-cpython-315t/psutil
+      copying psutil/_pslinux.py -> build/lib.linux-x86_64-cpython-315t/psutil
+      copying psutil/_psbsd.py -> build/lib.linux-x86_64-cpython-315t/psutil
+      copying psutil/_psaix.py -> build/lib.linux-x86_64-cpython-315t/psutil
+      copying psutil/_ntuples.py -> build/lib.linux-x86_64-cpython-315t/psutil
+      copying psutil/_common.py -> build/lib.linux-x86_64-cpython-315t/psutil
+      copying psutil/__init__.py -> build/lib.linux-x86_64-cpython-315t/psutil
+      running build_ext
+      building 'psutil._psutil_linux' extension
+      cc -pthread -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fno-strict-overflow -Wsign-compare -Wunreachable-code -DNDEBUG -g -O3 -Wall -O3 -fstack-protector -fstack-clash-protection -U_FORTIFY_SOURCE -D_FORTIFY_SOURCE=2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fPIC -fPIC -DPSUTIL_POSIX=1 -DPSUTIL_SIZEOF_PID_T=4 -DPSUTIL_VERSION=722 -DPSUTIL_ETHTOOL_MISSING_TYPES=1 -DPSUTIL_LINUX=1 -I/root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-89911b68113a-compat-31b33d68c68a/include -I/root/.local/share/uv/python/cpython-3.15.3+freethreaded-linux-x86_64-gnu/include/python3.15t -c psutil/_psutil_linux.c -o build/temp.linux-x86_64-cpython-315t/psutil/_psutil_linux.o
+      psutil could not be compiled from sources. gcc is not installed. Try running:
+        sudo apt-get install gcc python3-dev
+      error: [Errno 2] No such file or directory: 'cc'
+      [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+  ERROR: Failed building wheel for psutil
+Failed to build psutil
+error: failed-wheel-build-for-install
+
+× Failed to build installable wheels for some pyproject.toml based projects
+╰─> psutil
+Command failed with exit code 1
+(falling back to unique venv)
+Creating the virtual environment /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-89911b68113a-compat-31b33d68c68a-bm-nbody
+# /root/py315-freethreading-bench/.venvs/3.15t/bin/python -m venv --without-pip /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-89911b68113a-compat-31b33d68c68a-bm-nbody
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-89911b68113a-compat-31b33d68c68a-bm-nbody/bin/python -m ensurepip -v -U
+Using pip 26.3.1 from /tmp/tmpo9qyqa3a/pip-26.3.1-py3-none-any.whl/pip (python 3.15)
+Looking in links: /tmp/tmpo9qyqa3a
+Processing /tmp/tmpo9qyqa3a/pip-26.3.1-py3-none-any.whl
+Installing collected packages: pip
+  changing mode of /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-89911b68113a-compat-31b33d68c68a-bm-nbody/bin/pip3 to 755
+  changing mode of /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-89911b68113a-compat-31b33d68c68a-bm-nbody/bin/pip3.15 to 755
+Successfully installed pip-26.3.1
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-89911b68113a-compat-31b33d68c68a-bm-nbody/bin/python -m pip install -U 'setuptools>=18.5' wheel
+Collecting setuptools>=18.5
+  Using cached setuptools-84.2.1-py3-none-any.whl.metadata (6.6 kB)
+Collecting wheel
+  Using cached wheel-0.48.0-py3-none-any.whl.metadata (2.3 kB)
+Collecting packaging>=24.0 (from wheel)
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Using cached setuptools-84.2.1-py3-none-any.whl (876 kB)
+Using cached wheel-0.48.0-py3-none-any.whl (33 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Installing collected packages: setuptools, packaging, wheel
+
+Successfully installed packaging-26.4 setuptools-84.2.1 wheel-0.48.0
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-89911b68113a-compat-31b33d68c68a-bm-nbody/bin/python -m pip --version
+pip 26.3.1 from /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-89911b68113a-compat-31b33d68c68a-bm-nbody/lib/python3.15t/site-packages/pip (python 3.15)
+Installing requirements into the virtual environment /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-89911b68113a-compat-31b33d68c68a-bm-nbody
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-89911b68113a-compat-31b33d68c68a-bm-nbody/bin/python -m pip install pyperf==2.10.0
+Collecting pyperf==2.10.0
+  Using cached pyperf-2.10.0-py3-none-any.whl.metadata (6.2 kB)
+Collecting psutil>=5.9.0 (from pyperf==2.10.0)
+  Using cached psutil-7.2.2.tar.gz (493 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Using cached pyperf-2.10.0-py3-none-any.whl (144 kB)
+Building wheels for collected packages: psutil
+  Building wheel for psutil (pyproject.toml): started
+  Building wheel for psutil (pyproject.toml): finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  × Building wheel for psutil (pyproject.toml) did not run successfully.
+  │ exit code: 1
+  ╰─> [20 lines of output]
+      running bdist_wheel
+      running build
+      running build_py
+      creating build/lib.linux-x86_64-cpython-315t/psutil
+      copying psutil/_pswindows.py -> build/lib.linux-x86_64-cpython-315t/psutil
+      copying psutil/_pssunos.py -> build/lib.linux-x86_64-cpython-315t/psutil
+      copying psutil/_psposix.py -> build/lib.linux-x86_64-cpython-315t/psutil
+      copying psutil/_psosx.py -> build/lib.linux-x86_64-cpython-315t/psutil
+      copying psutil/_pslinux.py -> build/lib.linux-x86_64-cpython-315t/psutil
+      copying psutil/_psbsd.py -> build/lib.linux-x86_64-cpython-315t/psutil
+      copying psutil/_psaix.py -> build/lib.linux-x86_64-cpython-315t/psutil
+      copying psutil/_ntuples.py -> build/lib.linux-x86_64-cpython-315t/psutil
+      copying psutil/_common.py -> build/lib.linux-x86_64-cpython-315t/psutil
+      copying psutil/__init__.py -> build/lib.linux-x86_64-cpython-315t/psutil
+      running build_ext
+      building 'psutil._psutil_linux' extension
+      cc -pthread -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fno-strict-overflow -Wsign-compare -Wunreachable-code -DNDEBUG -g -O3 -Wall -O3 -fstack-protector -fstack-clash-protection -U_FORTIFY_SOURCE -D_FORTIFY_SOURCE=2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fPIC -fPIC -DPSUTIL_POSIX=1 -DPSUTIL_SIZEOF_PID_T=4 -DPSUTIL_VERSION=722 -DPSUTIL_ETHTOOL_MISSING_TYPES=1 -DPSUTIL_LINUX=1 -I/root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-89911b68113a-compat-31b33d68c68a-bm-nbody/include -I/root/.local/share/uv/python/cpython-3.15.3+freethreaded-linux-x86_64-gnu/include/python3.15t -c psutil/_psutil_linux.c -o build/temp.linux-x86_64-cpython-315t/psutil/_psutil_linux.o
+      psutil could not be compiled from sources. gcc is not installed. Try running:
+        sudo apt-get install gcc python3-dev
+      error: [Errno 2] No such file or directory: 'cc'
+      [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+  ERROR: Failed building wheel for psutil
+Failed to build psutil
+error: failed-wheel-build-for-install
+
+× Failed to build installable wheels for some pyproject.toml based projects
+╰─> psutil
+Command failed with exit code 1
+(benchmark will be skipped)
+
+
+[1/1] nbody...
+ERROR: Benchmark nbody failed: could not install requirements
+
+ERROR: No benchmark was run

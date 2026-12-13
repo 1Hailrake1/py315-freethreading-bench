@@ -1,0 +1,50 @@
+Python benchmark suite 1.14.0
+
+
+==================================================
+( 1/1) creating venv for benchmark (nbody)
+
+(trying common venv first)
+Installing requirements into the virtual environment /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-134d81bc2363-compat-31b33d68c68a
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-134d81bc2363-compat-31b33d68c68a/bin/python -m pip install pyperf==2.10.0
+Requirement already satisfied: pyperf==2.10.0 in ./venv/cpython3.15-134d81bc2363-compat-31b33d68c68a/lib/python3.15/site-packages (2.10.0)
+Requirement already satisfied: psutil>=5.9.0 in ./venv/cpython3.15-134d81bc2363-compat-31b33d68c68a/lib/python3.15/site-packages (from pyperf==2.10.0) (7.2.2)
+Installing requirements into the virtual environment /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-134d81bc2363-compat-31b33d68c68a
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-134d81bc2363-compat-31b33d68c68a/bin/python -m pip install psutil
+Requirement already satisfied: psutil in ./venv/cpython3.15-134d81bc2363-compat-31b33d68c68a/lib/python3.15/site-packages (7.2.2)
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-134d81bc2363-compat-31b33d68c68a/bin/python -m pip freeze
+packaging==26.4
+psutil==7.2.2
+pyperf==2.10.0
+setuptools==84.2.1
+wheel==0.48.0
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-134d81bc2363-compat-31b33d68c68a/bin/python -m pip freeze
+packaging==26.4
+psutil==7.2.2
+pyperf==2.10.0
+setuptools==84.2.1
+wheel==0.48.0
+
+[1/1] nbody...
+# /root/py315-freethreading-bench/.venvs/pyperformance/venv/cpython3.15-134d81bc2363-compat-31b33d68c68a/bin/python -u /root/py315-freethreading-bench/.venvs/analysis/lib/python3.15/site-packages/pyperformance/data-files/benchmarks/bm_nbody/run_benchmark.py --fast --affinity=0 --inherit-environ OMP_NUM_THREADS,OPENBLAS_NUM_THREADS,PYTHON_JIT,PYPERFORMANCE_RUNID --output /tmp/tmp5ouy91j1
+....
+WARNING: the benchmark result may be unstable
+* the standard deviation (10.5 ms) is 15% of the mean (72.5 ms)
+
+Try to rerun the benchmark with more runs, values and/or loops.
+Run 'python -m pyperf system tune' command to reduce the system jitter.
+Use pyperf stats, pyperf dump and pyperf hist to analyze results.
+Use --quiet option to hide these warnings.
+
+nbody: Mean +- std dev: 72.5 ms +- 10.5 ms
+
+Performance version: 1.14.0
+Python version: 3.15.3 (64-bit)
+Report on Linux-7.0.0-15-generic-x86_64-with-glibc2.43
+Number of logical CPUs: 16
+Start date: 2026-12-13 18:36:50.099444
+End date: 2026-12-13 18:36:55.505753
+
+### nbody ###
+Mean +- std dev: 72.5 ms +- 10.5 ms
+
