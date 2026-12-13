@@ -1,0 +1,20 @@
+[project]
+name = "py315-freethreading-bench"
+version = "1.0.0"
+description = "CPython 3.15 parallelism benchmarks: free-threaded build, GIL, JIT, multiprocessing, subinterpreters"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.14"
+dependencies = ["numpy==2.5.5"]
+
+[dependency-groups]
+test = ["pytest>=9"]
+analysis = ["pandas>=3", "matplotlib>=3.11", "scipy>=1.18"]
+perf = ["pyperformance==1.14.0"]
+
+[tool.uv]
+package = false
+default-groups = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

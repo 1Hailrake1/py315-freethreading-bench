@@ -1,0 +1,9 @@
+.claude/
+CLAUDE.md
+.venv/
+.venvs/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+results/*_estimate/
