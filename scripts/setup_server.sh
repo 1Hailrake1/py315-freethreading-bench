@@ -4,7 +4,8 @@ set -euo pipefail
 UV_VERSION=0.13.15
 
 apt-get update
-apt-get install -y git tmux curl ca-certificates util-linux
+# gcc: pyperf needs psutil, which has no free-threaded (cp315t) wheel and is built from source
+apt-get install -y git tmux curl ca-certificates util-linux gcc
 
 # Background maintenance that would add noise during measurements.
 for unit in unattended-upgrades.service apt-daily.timer apt-daily-upgrade.timer; do
