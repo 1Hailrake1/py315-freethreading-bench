@@ -287,7 +287,10 @@ def run_pyperformance(cfg, run_dir, cpu):
         env.pop("PYTHONPATH")
         t0 = time.time()
         log.info("pyperformance %s: %s", label, " ".join(cmd))
-        with open(os.path.join(out_dir, label + ".log"), "w") as f:
+        # Append, so a failed attempt stays in the log after a retry via --resume.
+        with open(os.path.join(out_dir, label + ".log"), "a") as f:
+            f.write("=== %s %s\n" % (now_utc(), " ".join(cmd)))
+            f.flush()
             rc = subprocess.run(cmd, cwd=venv_dir, env=env, stdout=f, stderr=subprocess.STDOUT).returncode
         log.info("pyperformance %s rc=%s in %.1f min", label, rc, (time.time() - t0) / 60)
         if rc != 0:
