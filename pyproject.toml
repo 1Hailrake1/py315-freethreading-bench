@@ -9,7 +9,7 @@ dependencies = ["numpy==2.5.5"]
 
 [dependency-groups]
 test = ["pytest>=9"]
-analysis = ["pandas>=3", "matplotlib>=3.11", "scipy>=1.18"]
+analysis = ["pandas>=3", "matplotlib>=3.11", "scipy>=1.18", "tabulate>=0.9"]
 perf = ["pyperformance==1.14.0"]
 
 [tool.uv]
