@@ -37,6 +37,7 @@ MUTED = "#666666"
 GRID = "#e6e6e6"
 
 plt.rcParams.update({
+    "svg.hashsalt": "py315-bench",
     "font.family": "DejaVu Sans", "font.size": 9, "axes.titlesize": 10, "axes.labelsize": 9,
     "axes.edgecolor": MUTED, "axes.labelcolor": TEXT, "xtick.color": MUTED, "ytick.color": MUTED,
     "axes.spines.top": False, "axes.spines.right": False, "axes.grid": True, "grid.color": GRID,
@@ -46,7 +47,8 @@ plt.rcParams.update({
 
 def save(fig, out_dir, name):
     fig.savefig(os.path.join(out_dir, name + ".png"), bbox_inches="tight")
-    fig.savefig(os.path.join(out_dir, name + ".svg"), bbox_inches="tight")
+    # No creation date in SVG, so rerunning the analysis gives byte-identical files.
+    fig.savefig(os.path.join(out_dir, name + ".svg"), bbox_inches="tight", metadata={"Date": None})
     plt.close(fig)
 
 
