@@ -336,3 +336,12 @@
 2026-12-13 18:37:18,310 INFO pyperformance 3.14t: /root/py315-freethreading-bench/.venvs/analysis/bin/pyperformance run --fast --python /root/py315-freethreading-bench/.venvs/3.14t/bin/python -b nbody --affinity 0 --inherit-environ PYTHON_JIT,OPENBLAS_NUM_THREADS,OMP_NUM_THREADS -o /root/py315-freethreading-bench/results/20261213T183236Z_smoke/pyperformance/3.14t.json
 2026-12-13 18:37:45,547 INFO pyperformance 3.14t rc=0 in 0.5 min
 2026-12-13 18:37:45,547 INFO finished in 0.08 h
+2026-12-13 18:42:04,066 INFO resume 20261213T183236Z_smoke at commit f5aaa85fc30ec5d49954453fa0e83c4ee7469d17 (plan commit 647a510d05e2ef940576c9257c15d2b1f94e669b)
+2026-12-13 18:42:04,066 WARNING git commit differs from the commit the run started with
+2026-12-13 18:42:04,754 INFO plan: 304 cells x 1 repeats = 304 runs; workers=[1, 2, 4, 8, 12, 16] base=[1, 4, 16]
+2026-12-13 18:42:04,755 INFO pyperformance after the matrix: ['nbody'], about 4 min
+2026-12-13 18:42:04,755 INFO estimate: 2.3 min per round, 0.11 h total
+2026-12-13 18:42:04,758 INFO 304 runs already recorded
+2026-12-13 18:42:04,758 INFO pyperformance 3.15t: /root/py315-freethreading-bench/.venvs/analysis/bin/pyperformance run --fast --python /root/py315-freethreading-bench/.venvs/3.15t/bin/python -b nbody --affinity 0 --inherit-environ PYTHON_JIT,OPENBLAS_NUM_THREADS,OMP_NUM_THREADS -o /root/py315-freethreading-bench/results/20261213T183236Z_smoke/pyperformance/3.15t.json
+2026-12-13 18:42:17,256 INFO pyperformance 3.15t rc=0 in 0.2 min
+2026-12-13 18:42:17,256 INFO finished in 0.00 h
